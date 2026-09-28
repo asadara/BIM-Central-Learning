@@ -1,7 +1,8 @@
 /**
  * BIM Mindset Quiz Logic
- * Lightweight, interactive quiz for BIM mindset understanding
- * Features: randomization, scoring, review mode, localStorage persistence
+ * Lightweight, interactive quiz for BIM mindset understanding.
+ * Features: difficulty/domain-aware randomization, scoring, review mode,
+ * localStorage persistence, and authenticated backend submission.
  */
 
 class BIMMindsetQuiz {
@@ -47,7 +48,7 @@ class BIMMindsetQuiz {
 
     async loadQuestions() {
         try {
-            const response = await fetch('/js/bim-mindset-question-bank-60.json');
+            const response = await fetch('/js/bim-mindset-question-bank-v2.json');
             if (!response.ok) {
                 throw new Error(`HTTP ${response.status}: ${response.statusText}`);
             }
@@ -56,6 +57,8 @@ class BIMMindsetQuiz {
             if (!Array.isArray(this.questions) || this.questions.length === 0) {
                 throw new Error('Invalid question bank format');
             }
+
+            this.validateQuestionBank(this.questions);
 
         } catch (error) {
             console.error('Error loading questions:', error);
@@ -100,16 +103,57 @@ class BIMMindsetQuiz {
             .replace(/\u00C3\u00A2\u00E2\u201A\u00AC\u00E2\u20AC\u00A0\u00E2\u20AC\u2122/g, '->');
     }
 
+    validateQuestionBank(questions) {
+        const allowedLevels = new Set(['basic', 'intermediate', 'advanced']);
+        const allowedDomains = new Set([
+            'bim-purpose',
+            'model-data-process-use-value',
+            'information-need',
+            'information-lifecycle',
+            'status-version-traceability',
+            'roles-responsibility-mindset',
+            'bim-use-contractor-value',
+            'misconceptions'
+        ]);
+        const ids = new Set();
+
+        questions.forEach((question, index) => {
+            const valid = question
+                && typeof question.id === 'string'
+                && !ids.has(question.id)
+                && allowedLevels.has(question.level)
+                && allowedDomains.has(question.domain)
+                && question.type === 'single'
+                && typeof question.prompt === 'string'
+                && Array.isArray(question.choices)
+                && question.choices.length === 4
+                && Number.isInteger(question.answer_index)
+                && question.answer_index >= 0
+                && question.answer_index <= 3
+                && typeof question.explanation === 'string';
+
+            if (!valid) {
+                throw new Error(`Invalid question bank entry at index ${index}`);
+            }
+
+            ids.add(question.id);
+        });
+    }
+
     checkPreviousAttempt() {
         const lastAttempt = localStorage.getItem('bim-mindset-quiz-last-attempt');
         if (lastAttempt) {
-            const attempt = JSON.parse(lastAttempt);
-            const timeDiff = Date.now() - attempt.timestamp;
-            const hoursDiff = timeDiff / (1000 * 60 * 60);
+            try {
+                const attempt = JSON.parse(lastAttempt);
+                const timeDiff = Date.now() - attempt.timestamp;
+                const hoursDiff = timeDiff / (1000 * 60 * 60);
 
-            // Show previous score if less than 24 hours ago
-            if (hoursDiff < 24) {
-                this.showPreviousAttempt(attempt);
+                // Show previous score if less than 24 hours ago
+                if (hoursDiff < 24) {
+                    this.showPreviousAttempt(attempt);
+                }
+            } catch (error) {
+                console.warn('Ignoring invalid BIM Mindset quiz history:', error);
             }
         }
     }
@@ -138,28 +182,58 @@ class BIMMindsetQuiz {
 
     prepareQuestions() {
         const pool = this.dedupeQuestions(this.questions);
-        const basicPool = this.shuffleArray(pool.filter(q => this.getLevelGroup(q.level) === 'basic'));
-        const intermediatePool = this.shuffleArray(pool.filter(q => this.getLevelGroup(q.level) === 'intermediate'));
-        const advancedPool = this.shuffleArray(pool.filter(q => this.getLevelGroup(q.level) === 'advanced'));
+        const targets = { basic: 4, intermediate: 4, advanced: 2 };
+        const selected = [];
+        const selectedIds = new Set();
+        const domainCounts = new Map();
 
-        const selected = [
-            ...basicPool.splice(0, Math.ceil(this.maxQuestions * 0.4)),
-            ...intermediatePool.splice(0, Math.ceil(this.maxQuestions * 0.4)),
-            ...advancedPool.splice(0, Math.floor(this.maxQuestions * 0.2))
-        ];
+        Object.entries(targets).forEach(([level, target]) => {
+            const levelPool = this.shuffleArray(pool.filter(question => this.getLevelGroup(question.level) === level));
+            this.takeQuestions(levelPool, target, selected, selectedIds, domainCounts, true);
+
+            const selectedAtLevel = selected.filter(question => this.getLevelGroup(question.level) === level).length;
+            if (selectedAtLevel < target) {
+                console.warn(`BIM Mindset quiz could not satisfy the domain cap for ${level}; filling from the same level.`);
+                this.takeQuestions(levelPool, target - selectedAtLevel, selected, selectedIds, domainCounts, false);
+            }
+        });
 
         if (selected.length < this.maxQuestions) {
-            const selectedIds = new Set(selected.map(q => q.id || q.prompt));
+            console.warn('BIM Mindset quiz difficulty pool is insufficient; filling from other unique questions.');
             const remainderPool = this.shuffleArray(pool.filter(q => !selectedIds.has(q.id || q.prompt)));
-            selected.push(...remainderPool.slice(0, this.maxQuestions - selected.length));
+            this.takeQuestions(remainderPool, this.maxQuestions - selected.length, selected, selectedIds, domainCounts, true);
+            if (selected.length < this.maxQuestions) {
+                this.takeQuestions(remainderPool, this.maxQuestions - selected.length, selected, selectedIds, domainCounts, false);
+            }
         }
 
         selected.forEach((question) => {
             delete question.shuffledChoices;
             delete question.shuffledCorrectIndex;
+            delete question.shuffledChoiceOriginalIndices;
         });
 
         this.selectedQuestions = this.shuffleArray(selected).slice(0, this.maxQuestions);
+    }
+
+    takeQuestions(pool, count, selected, selectedIds, domainCounts, enforceDomainCap) {
+        let added = 0;
+
+        for (const question of pool) {
+            if (added >= count) break;
+
+            const key = question.id || question.prompt;
+            const domain = question.domain || 'unclassified';
+            const domainCount = domainCounts.get(domain) || 0;
+            if (selectedIds.has(key) || (enforceDomainCap && domainCount >= 2)) {
+                continue;
+            }
+
+            selected.push(question);
+            selectedIds.add(key);
+            domainCounts.set(domain, domainCount + 1);
+            added++;
+        }
     }
 
     getLevelGroup(level) {
@@ -537,6 +611,7 @@ class BIMMindsetQuiz {
 }
 
 // Initialize quiz when DOM is loaded
+window.BIMMindsetQuiz = BIMMindsetQuiz;
 document.addEventListener('DOMContentLoaded', () => {
-    new BIMMindsetQuiz();
+    window.bimMindsetQuiz = new BIMMindsetQuiz();
 });

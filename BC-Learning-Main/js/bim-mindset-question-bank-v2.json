@@ -1,0 +1,585 @@
+[
+  {
+    "id": "BM-001", "domain": "bim-purpose", "level": "basic", "type": "single",
+    "prompt": "Makna BIM yang paling tepat pada tingkat mindset adalah...",
+    "choices": ["Teknik membuat visualisasi bangunan", "Cara kerja kolaboratif untuk mengelola informasi dan mendukung keputusan", "Nama umum untuk software pemodelan", "Metode mengganti seluruh proses proyek dengan model 3D"],
+    "answer_index": 1, "explanation": "BIM menghubungkan orang, proses, dan informasi agar keputusan proyek dibuat dengan dasar yang dapat dipercaya."
+  },
+  {
+    "id": "BM-002", "domain": "bim-purpose", "level": "basic", "type": "single",
+    "prompt": "Mengapa model 3D saja belum cukup disebut penerapan BIM yang bernilai?",
+    "choices": ["Karena model harus selalu disertai animasi", "Karena semua elemen harus sangat detail", "Karena informasi perlu dikelola dan digunakan untuk tujuan proyek", "Karena model hanya boleh dibuat oleh satu disiplin"],
+    "answer_index": 2, "explanation": "Geometri menjadi bernilai ketika informasi di dalam dan di sekitarnya dikelola untuk penggunaan yang jelas."
+  },
+  {
+    "id": "BM-003", "domain": "bim-purpose", "level": "basic", "type": "single",
+    "prompt": "Titik awal yang paling tepat sebelum tim memproduksi informasi BIM adalah...",
+    "choices": ["Memilih software dengan fitur terbanyak", "Menentukan tujuan dan keputusan yang perlu didukung", "Membuat model sedetail mungkin", "Mengumpulkan semua data yang tersedia"],
+    "answer_index": 1, "explanation": "Tujuan penggunaan menentukan informasi apa yang benar-benar perlu diproduksi, diperiksa, dan diserahkan."
+  },
+  {
+    "id": "BM-004", "domain": "bim-purpose", "level": "basic", "type": "single",
+    "prompt": "Nilai utama BIM bagi proyek muncul ketika...",
+    "choices": ["Tampilan model terlihat realistis", "Semua anggota tim memakai software yang sama", "Informasi membantu keputusan dan mengurangi risiko salah informasi", "Jumlah file proyek bertambah"],
+    "answer_index": 2, "explanation": "Nilai BIM diukur dari kegunaan informasi bagi keputusan, koordinasi, dan pengendalian risiko, bukan dari tampilannya."
+  },
+  {
+    "id": "BM-005", "domain": "bim-purpose", "level": "intermediate", "type": "single",
+    "prompt": "Tim telah membuat model rinci, tetapi belum menyepakati untuk keputusan apa model itu dipakai. Tindakan terbaik adalah...",
+    "choices": ["Melanjutkan detail agar model tampak lengkap", "Mengganti aplikasi pemodelan", "Menetapkan BIM Use dan kebutuhan informasi sebelum melanjutkan", "Mempublikasikan model sebagai acuan lapangan"],
+    "answer_index": 2, "explanation": "Tanpa tujuan penggunaan, tingkat detail dan data tidak dapat dinilai cukup, kurang, atau berlebihan."
+  },
+  {
+    "id": "BM-006", "domain": "bim-purpose", "level": "intermediate", "type": "single",
+    "prompt": "Seorang manajer menilai keberhasilan BIM dari jumlah model yang dibuat. Ukuran yang lebih bermakna adalah...",
+    "choices": ["Ukuran file total", "Jumlah objek per model", "Seberapa baik informasi mendukung keputusan yang disepakati", "Banyaknya warna dan material visual"],
+    "answer_index": 2, "explanation": "Output yang banyak tidak menjamin value; keberhasilan perlu dikaitkan dengan penggunaan dan hasil keputusan."
+  },
+  {
+    "id": "BM-007", "domain": "bim-purpose", "level": "intermediate", "type": "single",
+    "prompt": "Hubungan paling tepat antara BIM dan software adalah...",
+    "choices": ["BIM adalah satu merek software", "Software menentukan seluruh proses proyek", "Software mendukung proses BIM, tetapi bukan BIM itu sendiri", "BIM hanya ada jika semua pihak memakai aplikasi yang identik"],
+    "answer_index": 2, "explanation": "Software adalah alat produksi atau pertukaran; tujuan, proses, tanggung jawab, dan penggunaan informasi tetap ditentukan oleh tim."
+  },
+  {
+    "id": "BM-008", "domain": "bim-purpose", "level": "intermediate", "type": "single",
+    "prompt": "Model koordinasi tersedia, tetapi rapat tetap memakai tangkapan layar lama tanpa sumber yang jelas. Masalah mindset utamanya adalah...",
+    "choices": ["Resolusi gambar terlalu rendah", "Rapat tidak memakai layar besar", "Informasi tidak dihubungkan ke sumber dan tujuan keputusan", "Model belum memiliki tekstur"],
+    "answer_index": 2, "explanation": "BIM menuntut keputusan memakai informasi yang dapat dikenali sumber, status, dan relevansinya."
+  },
+  {
+    "id": "BM-009", "domain": "bim-purpose", "level": "intermediate", "type": "single",
+    "prompt": "Proyek membeli teknologi BIM baru, tetapi alur pemeriksaan dan tanggung jawab tetap tidak jelas. Hasil yang paling mungkin adalah...",
+    "choices": ["Semua informasi otomatis menjadi valid", "Koordinasi otomatis selesai", "Teknologi mempercepat produksi tanpa menjamin kendali informasi", "Kebutuhan informasi tidak lagi diperlukan"],
+    "answer_index": 2, "explanation": "Teknologi tidak menggantikan kebutuhan akan proses, kewenangan, dan kriteria penggunaan yang jelas."
+  },
+  {
+    "id": "BM-010", "domain": "bim-purpose", "level": "advanced", "type": "single",
+    "prompt": "Dua opsi implementasi tersedia: model sangat detail tanpa tujuan, atau model lebih sederhana yang tervalidasi untuk keputusan pengadaan. Pilihan yang paling sesuai mindset BIM adalah...",
+    "choices": ["Model paling detail karena memuat objek terbanyak", "Keduanya sama selama dibuat dengan software BIM", "Model tervalidasi karena sesuai tujuan dan dapat dipakai", "Model paling besar karena menunjukkan usaha lebih banyak"],
+    "answer_index": 2, "explanation": "Kesesuaian terhadap tujuan dan keandalan informasi lebih penting daripada detail atau ukuran model."
+  },
+  {
+    "id": "BM-011", "domain": "bim-purpose", "level": "advanced", "type": "single",
+    "prompt": "Direksi meminta bukti bahwa BIM menciptakan value. Jawaban paling kuat adalah...",
+    "choices": ["Menunjukkan jumlah software yang dilisensikan", "Menunjukkan keputusan yang lebih dapat diverifikasi beserta jejak informasinya", "Menampilkan render paling realistis", "Menghitung seluruh objek yang pernah dimodelkan"],
+    "answer_index": 1, "explanation": "Value perlu ditunjukkan melalui penggunaan informasi dan dampaknya pada keputusan, risiko, atau hasil delivery."
+  },
+  {
+    "id": "BM-012", "domain": "bim-purpose", "level": "advanced", "type": "single",
+    "prompt": "Sebuah proyek selesai tepat waktu walau informasi tersebar dan keputusan sulit ditelusuri. Kesimpulan yang paling tepat adalah...",
+    "choices": ["Proses informasi pasti sudah baik", "Hasil jadwal tidak otomatis membuktikan informasi dikelola secara andal", "BIM tidak diperlukan pada proyek tepat waktu", "Jejak keputusan hanya penting setelah handover"],
+    "answer_index": 1, "explanation": "Satu hasil proyek tidak menghapus risiko dari informasi yang tidak terkendali; kualitas proses tetap perlu dinilai."
+  },
+
+  {
+    "id": "BM-013", "domain": "model-data-process-use-value", "level": "basic", "type": "single",
+    "prompt": "Dalam rangkaian BIM, model terutama berfungsi sebagai...",
+    "choices": ["Pengganti seluruh dokumen proyek", "Bukti bahwa proses sudah disetujui", "Representasi digital geometri dan hubungan spasial", "Daftar keputusan manajemen"],
+    "answer_index": 2, "explanation": "Model merepresentasikan objek dan relasinya; status, proses, serta tujuan penggunaan tetap perlu dikelola."
+  },
+  {
+    "id": "BM-014", "domain": "model-data-process-use-value", "level": "basic", "type": "single",
+    "prompt": "Contoh BIM data adalah...",
+    "choices": ["Warna latar aplikasi", "Parameter, klasifikasi, kuantitas, spesifikasi, dan status", "Jumlah monitor modeller", "Gaya presentasi rapat"],
+    "answer_index": 1, "explanation": "Data memberi makna dan konteks pada objek sehingga informasi dapat diperiksa dan digunakan."
+  },
+  {
+    "id": "BM-015", "domain": "model-data-process-use-value", "level": "basic", "type": "single",
+    "prompt": "Yang dimaksud BIM process adalah...",
+    "choices": ["Urutan membuka menu software", "Alur membuat, memeriksa, meninjau, membagikan, dan memperbarui informasi", "Format warna model", "Daftar perangkat keras proyek"],
+    "answer_index": 1, "explanation": "Process mengatur perjalanan informasi dan interaksi para pihak, bukan sekadar operasi aplikasi."
+  },
+  {
+    "id": "BM-016", "domain": "model-data-process-use-value", "level": "basic", "type": "single",
+    "prompt": "BIM Use menjelaskan...",
+    "choices": ["Siapa vendor software proyek", "Untuk tujuan apa informasi BIM digunakan", "Berapa ukuran file model", "Bagaimana ikon aplikasi ditata"],
+    "answer_index": 1, "explanation": "BIM Use mengaitkan informasi dengan tujuan seperti koordinasi, kuantitas, perencanaan waktu, atau handover."
+  },
+  {
+    "id": "BM-017", "domain": "model-data-process-use-value", "level": "intermediate", "type": "single",
+    "prompt": "Geometri duct sudah akurat, tetapi atribut sistem dan status pemeriksaan kosong. Pernyataan paling tepat adalah...",
+    "choices": ["Model pasti siap untuk semua penggunaan", "Data tidak diperlukan jika bentuk benar", "Model mungkin berguna secara visual tetapi belum andal untuk penggunaan yang memerlukan data", "Status dapat ditebak dari tanggal file"],
+    "answer_index": 2, "explanation": "Akurasi geometri tidak menggantikan data dan status yang diperlukan oleh penggunaan tertentu."
+  },
+  {
+    "id": "BM-018", "domain": "model-data-process-use-value", "level": "intermediate", "type": "single",
+    "prompt": "Tim memiliki model dan data lengkap, tetapi tidak ada proses review sebelum digunakan. Unsur yang paling lemah adalah...",
+    "choices": ["Model", "Process", "Use", "Value"],
+    "answer_index": 1, "explanation": "Tanpa proses review dan otorisasi, kelengkapan informasi belum menjamin kelayakan penggunaan."
+  },
+  {
+    "id": "BM-019", "domain": "model-data-process-use-value", "level": "intermediate", "type": "single",
+    "prompt": "Satu model dipakai untuk koordinasi dan QTO. Sikap yang paling tepat adalah...",
+    "choices": ["Menganggap kebutuhan kedua use selalu sama", "Memeriksa apakah geometri dan data memenuhi kebutuhan masing-masing use", "Memilih use berdasarkan ukuran file", "Menghapus data agar model lebih ringan"],
+    "answer_index": 1, "explanation": "Setiap use memiliki kebutuhan informasi berbeda walaupun memakai sumber model yang sama."
+  },
+  {
+    "id": "BM-020", "domain": "model-data-process-use-value", "level": "intermediate", "type": "single",
+    "prompt": "Urutan hubungan yang paling logis adalah...",
+    "choices": ["Value menentukan bahwa semua data harus dibuat", "Tujuan use menentukan informasi, process menjaganya, lalu value muncul dari penggunaannya", "Model otomatis menghasilkan value tanpa proses", "Data menentukan tujuan proyek setelah model selesai"],
+    "answer_index": 1, "explanation": "Tujuan memandu kebutuhan; proses menjaga kualitas dan kewenangan; value muncul saat informasi benar-benar dipakai."
+  },
+  {
+    "id": "BM-021", "domain": "model-data-process-use-value", "level": "intermediate", "type": "single",
+    "prompt": "Dashboard terlihat lengkap, tetapi angka tidak dapat ditelusuri ke model atau sumber data. Kekurangan utamanya ada pada...",
+    "choices": ["Keindahan visual", "Jumlah grafik", "Keandalan hubungan data dan bukti", "Pilihan warna indikator"],
+    "answer_index": 2, "explanation": "Informasi bernilai harus dapat ditelusuri dan diverifikasi, bukan hanya mudah dilihat."
+  },
+  {
+    "id": "BM-022", "domain": "model-data-process-use-value", "level": "advanced", "type": "single",
+    "prompt": "Model cocok untuk visualisasi tender, lalu dipakai langsung menghitung kuantitas tanpa pemeriksaan atribut. Risiko utamanya adalah...",
+    "choices": ["Visualisasi menjadi kurang menarik", "Software tidak dapat membuka file", "Kebutuhan satu use dianggap cukup untuk use lain", "Jumlah disiplin menjadi terlalu banyak"],
+    "answer_index": 2, "explanation": "Kesesuaian untuk visualisasi tidak membuktikan kesiapan data bagi QTO; kebutuhan setiap use harus dinilai."
+  },
+  {
+    "id": "BM-023", "domain": "model-data-process-use-value", "level": "advanced", "type": "single",
+    "prompt": "Tim mempercepat produksi model, tetapi waktu keputusan tidak membaik karena review berulang. Perbaikan paling tepat adalah...",
+    "choices": ["Menambah detail seluruh objek", "Mengganti semua modeller", "Memperbaiki process, kriteria pemeriksaan, dan alur keputusan", "Membuat lebih banyak salinan model"],
+    "answer_index": 2, "explanation": "Bottleneck berada pada proses review dan keputusan, bukan semata kecepatan produksi geometri."
+  },
+  {
+    "id": "BM-024", "domain": "model-data-process-use-value", "level": "advanced", "type": "single",
+    "prompt": "Dua tim menghasilkan model yang sama akurat. Tim A memiliki data terlacak dan alur otorisasi; Tim B tidak. Mengapa value Tim A lebih kuat?",
+    "choices": ["Model Tim A pasti berukuran lebih besar", "Tim A memakai lebih banyak aplikasi", "Informasinya lebih siap dipercaya dan digunakan untuk keputusan", "Tim A tidak lagi memerlukan reviewer"],
+    "answer_index": 2, "explanation": "Value berasal dari informasi yang andal serta proses yang memungkinkan penggunaan dengan risiko lebih terkendali."
+  },
+
+  {
+    "id": "BM-025", "domain": "information-need", "level": "basic", "type": "single",
+    "prompt": "Prinsip kebutuhan informasi yang tepat adalah...",
+    "choices": ["Selalu memproduksi detail maksimum", "Mengumpulkan semua data yang mungkin tersedia", "Menyediakan informasi secukupnya untuk tujuan tertentu", "Mengurangi informasi agar file selalu kecil"],
+    "answer_index": 2, "explanation": "Informasi perlu proporsional terhadap keputusan: tidak kurang dan tidak berlebihan."
+  },
+  {
+    "id": "BM-026", "domain": "information-need", "level": "basic", "type": "single",
+    "prompt": "Mengapa informasi berlebihan dapat menjadi masalah?",
+    "choices": ["Semua data tambahan selalu salah", "Model rinci tidak dapat dibuka", "Biaya pemeriksaan dan pemeliharaan naik tanpa menambah manfaat keputusan", "Informasi hanya boleh berupa geometri"],
+    "answer_index": 2, "explanation": "Informasi yang tidak dibutuhkan tetap harus diproduksi, diperiksa, diperbarui, dan dipahami."
+  },
+  {
+    "id": "BM-027", "domain": "information-need", "level": "basic", "type": "single",
+    "prompt": "Kebutuhan informasi sebaiknya diturunkan dari...",
+    "choices": ["Fitur terbaru software", "Kebiasaan modeller", "Tujuan penggunaan dan keputusan yang akan dibuat", "Jumlah objek pada proyek sebelumnya"],
+    "answer_index": 2, "explanation": "Pengguna dan tujuan keputusan menentukan jenis, waktu, dan tingkat informasi yang diperlukan."
+  },
+  {
+    "id": "BM-028", "domain": "information-need", "level": "basic", "type": "single",
+    "prompt": "Pernyataan “lebih detail tidak otomatis lebih baik” berarti...",
+    "choices": ["Detail tidak pernah diperlukan", "Detail harus dinilai berdasarkan kegunaannya", "Semua model harus sederhana", "Hanya data teks yang penting"],
+    "answer_index": 1, "explanation": "Detail bernilai ketika membantu tujuan tertentu dan dapat dijaga keandalannya."
+  },
+  {
+    "id": "BM-029", "domain": "information-need", "level": "intermediate", "type": "single",
+    "prompt": "Tim QTO membutuhkan klasifikasi dan kuantitas, tetapi modeller fokus pada furnitur dekoratif. Respons terbaik adalah...",
+    "choices": ["Mempertahankan prioritas karena visual penting", "Mengalihkan usaha ke informasi yang dibutuhkan QTO", "Menghapus seluruh geometri", "Menunggu hingga akhir proyek"],
+    "answer_index": 1, "explanation": "Usaha produksi harus mengikuti kebutuhan use, bukan preferensi visual yang tidak mendukung keputusan."
+  },
+  {
+    "id": "BM-030", "domain": "information-need", "level": "intermediate", "type": "single",
+    "prompt": "Pengguna akhir belum menjelaskan data aset yang dibutuhkan saat handover. Tindakan awal yang paling tepat adalah...",
+    "choices": ["Mengisi semua parameter yang tersedia", "Mengklarifikasi kebutuhan pengguna sebelum produksi data", "Mengabaikan data hingga serah terima", "Menyalin kebutuhan proyek lain"],
+    "answer_index": 1, "explanation": "Klarifikasi lebih awal mencegah kekurangan data maupun produksi data yang tidak digunakan."
+  },
+  {
+    "id": "BM-031", "domain": "information-need", "level": "intermediate", "type": "single",
+    "prompt": "Kapan informasi dapat dianggap cukup?",
+    "choices": ["Saat ukuran file mencapai target", "Saat memenuhi kebutuhan penggunaan dan dapat diperiksa", "Saat semua objek memiliki jumlah parameter sama", "Saat tidak ada lagi data yang bisa ditambahkan"],
+    "answer_index": 1, "explanation": "Kecukupan bersifat purpose-driven dan perlu dapat diverifikasi terhadap kebutuhan."
+  },
+  {
+    "id": "BM-032", "domain": "information-need", "level": "intermediate", "type": "single",
+    "prompt": "Model konseptual diminta untuk membandingkan opsi tata letak. Informasi yang paling relevan adalah...",
+    "choices": ["Seluruh detail sambungan konstruksi", "Data pemeliharaan semua aset", "Geometri dan atribut yang cukup untuk membandingkan opsi", "Dokumentasi akhir instalasi"],
+    "answer_index": 2, "explanation": "Pada tahap perbandingan opsi, informasi harus fokus pada kriteria keputusan yang sedang dinilai."
+  },
+  {
+    "id": "BM-033", "domain": "information-need", "level": "intermediate", "type": "single",
+    "prompt": "Tim menerima permintaan “lengkapi model” tanpa tujuan penggunaan. Pertanyaan klarifikasi terbaik adalah...",
+    "choices": ["Software versi berapa yang dipakai?", "Berapa warna yang diinginkan?", "Keputusan apa yang harus didukung dan siapa penggunanya?", "Berapa banyak objek yang harus dibuat?"],
+    "answer_index": 2, "explanation": "Tujuan dan pengguna memberi dasar untuk menentukan isi, kualitas, dan waktu penyediaan informasi."
+  },
+  {
+    "id": "BM-034", "domain": "information-need", "level": "advanced", "type": "single",
+    "prompt": "Owner meminta seluruh aset dimodelkan sangat rinci sejak awal, tetapi hanya perlu estimasi luas. Sikap profesional terbaik adalah...",
+    "choices": ["Menolak seluruh permintaan owner", "Memenuhi tanpa diskusi", "Menjelaskan kebutuhan keputusan dan menyepakati informasi proporsional", "Mengganti model dengan spreadsheet tanpa koordinasi"],
+    "answer_index": 2, "explanation": "Tim perlu menghubungkan effort dengan tujuan sambil tetap mengklarifikasi kebutuhan bersama pemilik informasi."
+  },
+  {
+    "id": "BM-035", "domain": "information-need", "level": "advanced", "type": "single",
+    "prompt": "Dua pengguna meminta atribut berbeda untuk objek yang sama. Cara terbaik mengelolanya adalah...",
+    "choices": ["Memilih permintaan yang paling mudah", "Membuat semua atribut tanpa pemeriksaan", "Memetakan kebutuhan setiap use lalu menyepakati sumber dan waktu pengisian", "Menghapus atribut yang berbeda"],
+    "answer_index": 2, "explanation": "Kebutuhan yang berbeda dapat dipenuhi secara terencana jika tujuan, pemilik data, dan waktunya jelas."
+  },
+  {
+    "id": "BM-036", "domain": "information-need", "level": "advanced", "type": "single",
+    "prompt": "Model sangat lengkap tetapi banyak atribut tidak pernah diperbarui. Risiko terbesar adalah...",
+    "choices": ["Tampilan model kurang realistis", "Pengguna menganggap kelengkapan sebagai keandalan padahal datanya usang", "Model tidak dapat memiliki geometri", "Semua use otomatis berhenti"],
+    "answer_index": 1, "explanation": "Kelengkapan semu dapat meningkatkan kepercayaan yang salah; informasi perlu dipelihara sesuai penggunaannya."
+  },
+
+  {
+    "id": "BM-037", "domain": "information-lifecycle", "level": "basic", "type": "single",
+    "prompt": "Langkah pertama dalam alur informasi pada halaman BIM Mindset adalah...",
+    "choices": ["Authorize", "Handover", "Need", "Update"],
+    "answer_index": 2, "explanation": "Alur dimulai dari kebutuhan agar produksi memiliki tujuan yang jelas."
+  },
+  {
+    "id": "BM-038", "domain": "information-lifecycle", "level": "basic", "type": "single",
+    "prompt": "Fungsi utama tahap Check adalah...",
+    "choices": ["Menentukan kontrak proyek", "Mengganti seluruh informasi", "Memeriksa kelengkapan dan konsistensi", "Menghapus jejak perubahan"],
+    "answer_index": 2, "explanation": "Check membantu menemukan kekurangan atau ketidakkonsistenan sebelum informasi bergerak lebih lanjut."
+  },
+  {
+    "id": "BM-039", "domain": "information-lifecycle", "level": "basic", "type": "single",
+    "prompt": "Mengapa Authorize berbeda dari Produce?",
+    "choices": ["Authorize hanya memperindah informasi", "Produce selalu dilakukan setelah Use", "Membuat informasi tidak sama dengan memberi kewenangan untuk menggunakannya", "Keduanya selalu dilakukan orang yang sama"],
+    "answer_index": 2, "explanation": "Produksi menghasilkan informasi, sedangkan otorisasi menyatakan kelayakan penggunaan untuk tujuan tertentu."
+  },
+  {
+    "id": "BM-040", "domain": "information-lifecycle", "level": "basic", "type": "single",
+    "prompt": "Tahap Update dibutuhkan karena...",
+    "choices": ["Informasi proyek dapat berubah dan jejaknya perlu dikelola", "Semua file harus diganti setiap hari", "Review hanya boleh dilakukan sekali", "Handover menghapus semua versi"],
+    "answer_index": 1, "explanation": "Perubahan adalah bagian dari lifecycle; update harus menjaga informasi tetap relevan dan dapat ditelusuri."
+  },
+  {
+    "id": "BM-041", "domain": "information-lifecycle", "level": "intermediate", "type": "single",
+    "prompt": "Model langsung dipakai lapangan sesaat setelah modeller menyimpannya. Tahap yang paling jelas terlewati adalah...",
+    "choices": ["Need dan Produce", "Use dan Handover", "Check, Review, dan Authorize", "Update dan arsip pribadi"],
+    "answer_index": 2, "explanation": "Informasi produksi belum otomatis layak digunakan; pemeriksaan, review, dan otorisasi memberi kendali."
+  },
+  {
+    "id": "BM-042", "domain": "information-lifecycle", "level": "intermediate", "type": "single",
+    "prompt": "Informasi sudah diperiksa secara teknis tetapi belum dinilai cocok untuk tujuan rilis. Tahap berikutnya adalah...",
+    "choices": ["Produce ulang tanpa alasan", "Review kesesuaian terhadap tujuan", "Handover langsung", "Menghapus status"],
+    "answer_index": 1, "explanation": "Review menilai apakah hasil pemeriksaan memenuhi konteks dan tujuan penggunaan yang dimaksud."
+  },
+  {
+    "id": "BM-043", "domain": "information-lifecycle", "level": "intermediate", "type": "single",
+    "prompt": "Setelah keputusan desain berubah, model lama masih beredar. Tindakan lifecycle yang tepat adalah...",
+    "choices": ["Membiarkan pengguna memilih file", "Menghapus seluruh riwayat", "Memperbarui informasi dan mengomunikasikan status perubahan", "Membuat nama file lebih panjang tanpa review"],
+    "answer_index": 2, "explanation": "Update harus disertai kendali status agar pengguna dapat membedakan informasi yang berlaku dan yang telah digantikan."
+  },
+  {
+    "id": "BM-044", "domain": "information-lifecycle", "level": "intermediate", "type": "single",
+    "prompt": "Handover yang baik terutama berarti...",
+    "choices": ["Menyerahkan semua file kerja tanpa seleksi", "Menyerahkan informasi yang sesuai kebutuhan pengguna akhir", "Mengirim model dengan ukuran terbesar", "Menghapus catatan pemeriksaan"],
+    "answer_index": 1, "explanation": "Serah terima berorientasi pada kebutuhan penerima dan kegunaan informasi setelah delivery."
+  },
+  {
+    "id": "BM-045", "domain": "information-lifecycle", "level": "intermediate", "type": "single",
+    "prompt": "Mengapa lifecycle informasi perlu dilihat sebagai rangkaian, bukan pekerjaan sekali selesai?",
+    "choices": ["Agar jumlah file terus bertambah", "Agar semua orang menjadi modeller", "Karena kebutuhan, pemeriksaan, penggunaan, dan perubahan saling memengaruhi", "Karena model tidak pernah boleh digunakan"],
+    "answer_index": 2, "explanation": "Informasi berubah konteks dan status sepanjang proyek; setiap tahap memengaruhi keandalan tahap berikutnya."
+  },
+  {
+    "id": "BM-046", "domain": "information-lifecycle", "level": "advanced", "type": "single",
+    "prompt": "Tim memperbaiki model setelah review, tetapi tidak mengulang pemeriksaan sebelum rilis. Risiko prosesnya adalah...",
+    "choices": ["Model pasti lebih kecil", "Semua komentar otomatis tertutup", "Perubahan baru dapat lolos tanpa verifikasi", "Pengguna tidak membutuhkan status"],
+    "answer_index": 2, "explanation": "Perubahan dapat memperkenalkan kesalahan baru sehingga alur kontrol perlu dijalankan kembali secara proporsional."
+  },
+  {
+    "id": "BM-047", "domain": "information-lifecycle", "level": "advanced", "type": "single",
+    "prompt": "Informasi diotorisasi untuk koordinasi, lalu digunakan untuk pengadaan. Evaluasi paling tepat adalah...",
+    "choices": ["Otorisasi berlaku otomatis untuk semua tujuan", "Pengadaan tidak memerlukan data", "Kesesuaian dan otorisasi perlu dinilai untuk tujuan pengadaan", "Cukup mengganti nama file"],
+    "answer_index": 2, "explanation": "Kewenangan penggunaan melekat pada tujuan; rilis untuk satu use belum tentu memenuhi use lain."
+  },
+  {
+    "id": "BM-048", "domain": "information-lifecycle", "level": "advanced", "type": "single",
+    "prompt": "Pada akhir proyek, model terbaru berbeda dari kondisi terpasang. Prioritas sebelum handover adalah...",
+    "choices": ["Menambah efek visual", "Menghapus seluruh versi sebelumnya", "Memperbarui dan memverifikasi informasi terhadap kondisi yang diserahkan", "Mengirim model tanpa catatan"],
+    "answer_index": 2, "explanation": "Handover harus memberi penerima informasi yang relevan dan dapat dipercaya terhadap kondisi akhir."
+  },
+
+  {
+    "id": "BM-049", "domain": "status-version-traceability", "level": "basic", "type": "single",
+    "prompt": "File dengan waktu modifikasi paling baru...",
+    "choices": ["Selalu merupakan file yang berlaku", "Pasti sudah disetujui", "Belum tentu berstatus sah untuk digunakan", "Tidak memerlukan pemeriksaan"],
+    "answer_index": 2, "explanation": "Tanggal file tidak menggantikan status, versi, sumber, dan tujuan rilis."
+  },
+  {
+    "id": "BM-050", "domain": "status-version-traceability", "level": "basic", "type": "single",
+    "prompt": "Traceability membantu tim menjawab...",
+    "choices": ["Software mana yang paling mahal", "Siapa yang memiliki monitor terbesar", "Dari mana informasi dan keputusan berasal", "Berapa warna dalam model"],
+    "answer_index": 2, "explanation": "Jejak informasi memungkinkan sumber, perubahan, pemeriksaan, dan dasar keputusan ditelusuri."
+  },
+  {
+    "id": "BM-051", "domain": "status-version-traceability", "level": "basic", "type": "single",
+    "prompt": "Mengapa status informasi penting?",
+    "choices": ["Agar semua file memiliki nama panjang", "Agar model tampak formal", "Agar pengguna memahami kelayakan dan batas penggunaan", "Agar versi lama otomatis hilang"],
+    "answer_index": 2, "explanation": "Status memberi konteks apakah informasi masih dikerjakan, ditinjau, atau telah diotorisasi untuk tujuan tertentu."
+  },
+  {
+    "id": "BM-052", "domain": "status-version-traceability", "level": "basic", "type": "single",
+    "prompt": "Audit trail paling berguna untuk...",
+    "choices": ["Menggantikan seluruh komunikasi", "Menyembunyikan revisi lama", "Menelusuri perubahan dan dasar keputusan", "Menambah detail geometri"],
+    "answer_index": 2, "explanation": "Audit trail menjaga konteks perubahan sehingga keputusan dapat dijelaskan dan diperiksa kembali."
+  },
+  {
+    "id": "BM-053", "domain": "status-version-traceability", "level": "intermediate", "type": "single",
+    "prompt": "Site menerima dua file dengan nama hampir sama dan tidak tahu mana yang berlaku. Respons paling aman adalah...",
+    "choices": ["Memakai file berukuran terbesar", "Memakai file yang dikirim terakhir di chat", "Memeriksa sumber resmi, versi, status, dan tujuan rilis", "Menggabungkan kedua file"],
+    "answer_index": 2, "explanation": "Pemilihan informasi harus berdasarkan metadata dan alur resmi, bukan asumsi dari nama atau waktu pengiriman."
+  },
+  {
+    "id": "BM-054", "domain": "status-version-traceability", "level": "intermediate", "type": "single",
+    "prompt": "Perubahan keputusan disampaikan lewat percakapan informal, tetapi model tidak diperbarui. Risiko utamanya adalah...",
+    "choices": ["Model menjadi terlalu kecil", "Chat tidak dapat memuat gambar", "Sumber keputusan dan informasi kerja menjadi tidak selaras", "Semua data otomatis hilang"],
+    "answer_index": 2, "explanation": "Keputusan yang tidak masuk ke alur terkelola dapat membuat pengguna bekerja dengan dasar berbeda."
+  },
+  {
+    "id": "BM-055", "domain": "status-version-traceability", "level": "intermediate", "type": "single",
+    "prompt": "Model sudah direvisi, tetapi alasan perubahan tidak dicatat. Apa yang paling terdampak?",
+    "choices": ["Warna objek", "Kemampuan software", "Kemampuan menelusuri dasar keputusan", "Jumlah viewport"],
+    "answer_index": 2, "explanation": "Tanpa alasan dan hubungan ke keputusan, revisi sulit dipahami atau dipertanggungjawabkan kemudian."
+  },
+  {
+    "id": "BM-056", "domain": "status-version-traceability", "level": "intermediate", "type": "single",
+    "prompt": "Informasi yang terkelola ditandai oleh...",
+    "choices": ["Semua orang bebas mengubah file", "Satu orang menyimpan seluruh pengetahuan", "Status, versi, perubahan, dan tujuan rilis dapat ditelusuri", "File selalu berada di komputer terbaru"],
+    "answer_index": 2, "explanation": "Keterlacakan dan kejelasan penggunaan membedakan informasi terkelola dari kumpulan file biasa."
+  },
+  {
+    "id": "BM-057", "domain": "status-version-traceability", "level": "intermediate", "type": "single",
+    "prompt": "Sebuah drawing dan model menampilkan informasi berbeda. Tindakan pertama yang paling tepat adalah...",
+    "choices": ["Memilih model karena lebih modern", "Menahan penggunaan dan menelusuri status serta sumber keduanya", "Memilih drawing karena lebih mudah dicetak", "Mengambil nilai rata-rata"],
+    "answer_index": 1, "explanation": "Konflik informasi perlu dihentikan dari penggunaan sampai sumber, status, dan keputusan koreksinya jelas."
+  },
+  {
+    "id": "BM-058", "domain": "status-version-traceability", "level": "advanced", "type": "single",
+    "prompt": "Procurement memakai kuantitas dari model yang valid untuk koordinasi tetapi belum disetujui untuk pengadaan. Akar masalahnya adalah...",
+    "choices": ["Kuantitas tidak boleh berasal dari model", "Status dan tujuan rilis tidak diperiksa sebelum penggunaan", "Koordinasi selalu salah", "Model harus memiliki lebih banyak warna"],
+    "answer_index": 1, "explanation": "Informasi dapat valid untuk satu konteks namun belum layak untuk keputusan lain; tujuan rilis harus dihormati."
+  },
+  {
+    "id": "BM-059", "domain": "status-version-traceability", "level": "advanced", "type": "single",
+    "prompt": "Tim dapat menemukan file final, tetapi tidak dapat menjelaskan siapa yang menyetujui atau perubahan apa yang diterima. Penilaian terbaik adalah...",
+    "choices": ["Traceability sudah cukup karena file ditemukan", "Otorisasi tidak perlu dicatat", "Ketersediaan file belum sama dengan keterlacakan keputusan", "File final selalu membuktikan proses"],
+    "answer_index": 2, "explanation": "Traceability mencakup perjalanan dan kewenangan informasi, bukan hanya lokasi file terakhir."
+  },
+  {
+    "id": "BM-060", "domain": "status-version-traceability", "level": "advanced", "type": "single",
+    "prompt": "Setelah sengketa, tim baru mulai menyusun riwayat keputusan dari email dan chat. Pelajaran mindset yang paling tepat adalah...",
+    "choices": ["Jejak hanya penting saat klaim", "Kanal informal selalu dilarang", "Jejak keputusan seharusnya dibangun sepanjang proses, bukan direkonstruksi di akhir", "Model tidak perlu diperbarui"],
+    "answer_index": 2, "explanation": "Audit trail yang dipelihara sejak awal lebih andal dan efisien daripada rekonstruksi setelah masalah muncul."
+  },
+
+  {
+    "id": "BM-061", "domain": "roles-responsibility-mindset", "level": "basic", "type": "single",
+    "prompt": "Siapa yang bertanggung jawab terhadap keberhasilan BIM?",
+    "choices": ["Tim proyek sesuai peran masing-masing", "Hanya BIM Modeller", "Hanya vendor software", "Hanya project manager"],
+    "answer_index": 0, "explanation": "Produksi, pemeriksaan, otorisasi, dan penggunaan informasi melibatkan peran berbeda di seluruh tim."
+  },
+  {
+    "id": "BM-062", "domain": "roles-responsibility-mindset", "level": "basic", "type": "single",
+    "prompt": "Peran reviewer terutama berkaitan dengan...",
+    "choices": ["Membuat semua geometri", "Menilai informasi terhadap kriteria dan tujuan", "Memilih merek software", "Menggantikan seluruh pengguna"],
+    "answer_index": 1, "explanation": "Reviewer menilai kesesuaian hasil, sementara produksi dan otorisasi dapat berada pada peran lain."
+  },
+  {
+    "id": "BM-063", "domain": "roles-responsibility-mindset", "level": "basic", "type": "single",
+    "prompt": "Mengapa fungsi pembuat dan pemberi otorisasi perlu dibedakan secara jelas?",
+    "choices": ["Agar pekerjaan selalu lebih lambat", "Karena membuat informasi tidak otomatis memberi kewenangan penggunaan", "Agar modeller tidak melihat hasil", "Karena semua keputusan harus eksternal"],
+    "answer_index": 1, "explanation": "Kejelasan fungsi membantu memastikan informasi diperiksa dan dilepas oleh pihak yang berwenang."
+  },
+  {
+    "id": "BM-064", "domain": "roles-responsibility-mindset", "level": "basic", "type": "single",
+    "prompt": "Kolaborasi BIM yang baik berarti...",
+    "choices": ["Semua orang mengedit file yang sama kapan saja", "Satu disiplin menentukan semua keputusan", "Para pihak berbagi informasi melalui proses dan tanggung jawab yang disepakati", "Semua komunikasi diganti oleh model"],
+    "answer_index": 2, "explanation": "Kolaborasi membutuhkan kejelasan kontribusi, review, otorisasi, dan penggunaan—bukan sekadar akses bersama."
+  },
+  {
+    "id": "BM-065", "domain": "roles-responsibility-mindset", "level": "intermediate", "type": "single",
+    "prompt": "Engineer menganggap kualitas data sepenuhnya urusan modeller. Koreksi yang paling tepat adalah...",
+    "choices": ["Benar, karena hanya modeller membuka model", "Benar, jika model sudah berwarna", "Isi teknis memerlukan keterlibatan pemilik pengetahuan dan reviewer terkait", "Engineer hanya diperlukan saat handover"],
+    "answer_index": 2, "explanation": "Modeller dapat memproduksi, tetapi keakuratan teknis memerlukan tanggung jawab domain dan proses review."
+  },
+  {
+    "id": "BM-066", "domain": "roles-responsibility-mindset", "level": "intermediate", "type": "single",
+    "prompt": "Koordinator menemukan konflik, tetapi tiap disiplin menunggu koordinator memperbaiki model mereka. Respons terbaik adalah...",
+    "choices": ["Koordinator mengubah semua model tanpa konfirmasi", "Konflik diabaikan sampai konstruksi", "Semua model digabung menjadi satu file", "Pemilik informasi memperbaiki bagiannya melalui alur koordinasi yang jelas"],
+    "answer_index": 3, "explanation": "Koordinasi mengidentifikasi dan mengelola isu; tanggung jawab perbaikan tetap pada pemilik informasi terkait."
+  },
+  {
+    "id": "BM-067", "domain": "roles-responsibility-mindset", "level": "intermediate", "type": "single",
+    "prompt": "Semua anggota dapat mengunggah model, tetapi tidak jelas siapa yang boleh merilisnya. Yang perlu diperjelas adalah...",
+    "choices": ["Ukuran penyimpanan", "Jenis monitor", "Warna folder", "Wewenang review dan otorisasi"],
+    "answer_index": 3, "explanation": "Akses teknis tidak sama dengan authority; alur pelepasan harus menunjukkan siapa yang menilai dan mengizinkan penggunaan."
+  },
+  {
+    "id": "BM-068", "domain": "roles-responsibility-mindset", "level": "intermediate", "type": "single",
+    "prompt": "Site team menemukan kondisi berbeda dari model. Sikap kolaboratif yang paling tepat adalah...",
+    "choices": ["Laporkan bukti melalui alur yang disepakati agar informasi dapat ditinjau dan diperbarui", "Ubah model sumber tanpa pemberitahuan", "Abaikan karena model milik kantor", "Buat salinan pribadi sebagai acuan baru"],
+    "answer_index": 0, "explanation": "Pengguna lapangan ikut menjaga informasi dengan memberi umpan balik yang dapat ditelusuri kepada pemilik informasi."
+  },
+  {
+    "id": "BM-069", "domain": "roles-responsibility-mindset", "level": "intermediate", "type": "single",
+    "prompt": "Perilaku yang paling mencerminkan BIM mindset adalah...",
+    "choices": ["Memeriksa tujuan dan status sebelum memakai informasi", "Memilih file berdasarkan siapa pengirimnya", "Menilai kompetensi hanya dari kecepatan modeling", "Menyimpan koreksi untuk diri sendiri"],
+    "answer_index": 0, "explanation": "BIM mindset mengutamakan penggunaan informasi yang sadar tujuan, status, dan tanggung jawab."
+  },
+  {
+    "id": "BM-070", "domain": "roles-responsibility-mindset", "level": "advanced", "type": "single",
+    "prompt": "Project manager meminta modeller menyetujui sendiri model untuk mengejar jadwal. Respons paling tepat adalah...",
+    "choices": ["Setujui karena pembuat paling mengenal model", "Pertahankan review dan otorisasi oleh fungsi yang berwenang", "Hapus status agar cepat", "Kirim model lewat kanal informal"],
+    "answer_index": 1, "explanation": "Tekanan jadwal tidak menghapus kebutuhan pemisahan fungsi dan kewenangan penggunaan informasi."
+  },
+  {
+    "id": "BM-071", "domain": "roles-responsibility-mindset", "level": "advanced", "type": "single",
+    "prompt": "Koordinasi gagal walau tiap disiplin menghasilkan model berkualitas. Penyebab organisasi yang paling mungkin adalah...",
+    "choices": ["Geometri tiap disiplin terlalu akurat", "Tanggung jawab pertukaran, review, dan tindak lanjut lintas disiplin tidak jelas", "Semua pihak memiliki software", "Model memiliki klasifikasi"],
+    "answer_index": 1, "explanation": "Kualitas individual tidak cukup jika batas tanggung jawab dan proses kolaborasi antar tim tidak disepakati."
+  },
+  {
+    "id": "BM-072", "domain": "roles-responsibility-mindset", "level": "advanced", "type": "single",
+    "prompt": "Seorang ahli software menghasilkan model cepat, tetapi mengabaikan kriteria teknis dan umpan balik pengguna. Penilaian kompetensinya adalah...",
+    "choices": ["Kompeten penuh karena cepat", "Kompeten selama file dapat dibuka", "Kemampuan software belum cukup tanpa pemahaman tujuan, kualitas, dan kolaborasi", "Tidak perlu review jika berpengalaman"],
+    "answer_index": 2, "explanation": "Kompetensi BIM mencakup judgment informasi dan kolaborasi, bukan hanya operasi alat."
+  },
+
+  {
+    "id": "BM-073", "domain": "bim-use-contractor-value", "level": "basic", "type": "single",
+    "prompt": "BIM Use untuk menghubungkan elemen model dengan urutan pekerjaan adalah...",
+    "choices": ["Handover", "Coordination", "4D planning", "Visualisasi material"],
+    "answer_index": 2, "explanation": "4D menghubungkan informasi model dengan waktu, aktivitas, dan urutan pelaksanaan."
+  },
+  {
+    "id": "BM-074", "domain": "bim-use-contractor-value", "level": "basic", "type": "single",
+    "prompt": "Untuk penggunaan QTO, informasi yang paling relevan adalah...",
+    "choices": ["Efek pencahayaan", "Animasi kamera", "Warna latar model", "Klasifikasi, geometri, kuantitas, dan spesifikasi yang dapat diuji"],
+    "answer_index": 3, "explanation": "QTO membutuhkan objek dan data yang konsisten agar kuantitas dapat dihitung serta diverifikasi."
+  },
+  {
+    "id": "BM-075", "domain": "bim-use-contractor-value", "level": "basic", "type": "single",
+    "prompt": "Manfaat traceability bagi pengelolaan klaim adalah...",
+    "choices": ["Menghilangkan semua perbedaan pendapat", "Menjamin semua klaim diterima", "Menggantikan kontrak", "Membantu menunjukkan perubahan, waktu, dan dasar keputusan"],
+    "answer_index": 3, "explanation": "Jejak informasi menyediakan bukti konteks keputusan tanpa menjamin hasil klaim tertentu."
+  },
+  {
+    "id": "BM-076", "domain": "bim-use-contractor-value", "level": "basic", "type": "single",
+    "prompt": "Data handover sebaiknya disiapkan...",
+    "choices": ["Sepanjang delivery sesuai kebutuhan pengguna akhir", "Hanya pada hari terakhir proyek", "Setelah semua tim meninggalkan proyek", "Tanpa melibatkan penerima"],
+    "answer_index": 0, "explanation": "Persiapan bertahap memberi waktu untuk memastikan identitas aset, data, dan bukti sesuai kebutuhan operasi."
+  },
+  {
+    "id": "BM-077", "domain": "bim-use-contractor-value", "level": "intermediate", "type": "single",
+    "prompt": "Clash ditemukan pada model koordinasi. Value tercipta ketika tim...",
+    "choices": ["Menilai dampak, menetapkan tindak lanjut, dan memperbarui informasi", "Hanya menghitung jumlah clash", "Membuat tangkapan layar untuk presentasi", "Menghapus objek yang berkonflik"],
+    "answer_index": 0, "explanation": "Temuan menjadi value setelah diubah menjadi keputusan dan tindakan yang dapat ditelusuri."
+  },
+  {
+    "id": "BM-078", "domain": "bim-use-contractor-value", "level": "intermediate", "type": "single",
+    "prompt": "Model 4D memiliki animasi menarik, tetapi aktivitas tidak sesuai jadwal resmi. Penilaian terbaik adalah...",
+    "choices": ["Siap digunakan karena visualnya jelas", "Belum andal untuk keputusan waktu karena hubungan datanya tidak valid", "Lebih baik dari jadwal tanpa model", "Cukup digunakan untuk pengadaan"],
+    "answer_index": 1, "explanation": "4D bernilai jika hubungan elemen dan jadwal dapat dipercaya, bukan karena animasinya."
+  },
+  {
+    "id": "BM-079", "domain": "bim-use-contractor-value", "level": "intermediate", "type": "single",
+    "prompt": "Estimator menemukan kuantitas model berbeda dari dokumen lain. Langkah yang paling tepat adalah...",
+    "choices": ["Memilih angka yang lebih rendah", "Menelusuri sumber, asumsi, status, dan kebutuhan QTO", "Menjumlahkan kedua angka", "Mengabaikan perbedaan kecil"],
+    "answer_index": 1, "explanation": "Perbedaan perlu direkonsiliasi berdasarkan sumber dan aturan penggunaan sebelum menjadi dasar biaya."
+  },
+  {
+    "id": "BM-080", "domain": "bim-use-contractor-value", "level": "intermediate", "type": "single",
+    "prompt": "Kebutuhan model untuk coordination dan handover berbeda terutama karena...",
+    "choices": ["Handover tidak membutuhkan informasi", "Coordination hanya membutuhkan data biaya", "Pengguna dan keputusan yang didukung berbeda", "Keduanya harus selalu identik"],
+    "answer_index": 2, "explanation": "Coordination fokus pada hubungan antar elemen, sedangkan handover fokus pada informasi yang diperlukan penerima aset."
+  },
+  {
+    "id": "BM-081", "domain": "bim-use-contractor-value", "level": "intermediate", "type": "single",
+    "prompt": "Dimensi BIM sebaiknya dipahami sebagai...",
+    "choices": ["Standar universal untuk mengukur semua proyek", "Target jumlah model", "Shorthand yang perlu didefinisikan sesuai BIM Use", "Pengganti kebutuhan informasi"],
+    "answer_index": 2, "explanation": "Label 3D, 4D, 5D, dan seterusnya membantu komunikasi, tetapi makna dan kebutuhan konkretnya harus disepakati."
+  },
+  {
+    "id": "BM-082", "domain": "bim-use-contractor-value", "level": "advanced", "type": "single",
+    "prompt": "Kontraktor ingin memakai model desain untuk procurement. Sebelum digunakan, tim sebaiknya...",
+    "choices": ["Menganggap model desain selalu cukup", "Mengganti seluruh objek", "Menghapus metadata desain", "Memverifikasi klasifikasi, kuantitas, spesifikasi, status, dan tujuan rilis"],
+    "answer_index": 3, "explanation": "Model perlu diuji terhadap kebutuhan procurement; asalnya sebagai model desain tidak otomatis menjamin kesesuaian."
+  },
+  {
+    "id": "BM-083", "domain": "bim-use-contractor-value", "level": "advanced", "type": "single",
+    "prompt": "Program BIM melaporkan ribuan clash, tetapi tidak mencatat penyelesaian atau dampaknya. Kritik paling tepat adalah...",
+    "choices": ["Jumlah clash harus selalu nol", "Software clash tidak berguna", "Model harus lebih detail", "Aktivitas belum menunjukkan value tanpa tindak lanjut dan keputusan"],
+    "answer_index": 3, "explanation": "Metrik output tidak sama dengan hasil; value membutuhkan resolusi yang dapat dibuktikan."
+  },
+  {
+    "id": "BM-084", "domain": "bim-use-contractor-value", "level": "advanced", "type": "single",
+    "prompt": "Istilah 7D pada dua organisasi memiliki arti berbeda. Sikap yang paling tepat adalah...",
+    "choices": ["Definisikan makna, BIM Use, dan kebutuhan informasinya di awal proyek", "Pilih definisi vendor terbesar", "Anggap salah satu organisasi tidak memakai BIM", "Hindari semua pembahasan lifecycle"],
+    "answer_index": 0, "explanation": "Beyond 5D tidak selalu seragam; definisi proyek harus menghilangkan ambiguitas dan kembali ke tujuan penggunaan."
+  },
+
+  {
+    "id": "BM-085", "domain": "misconceptions", "level": "basic", "type": "single",
+    "prompt": "Pernyataan “sudah memakai Revit berarti sudah BIM” adalah...",
+    "choices": ["Keliru karena software saja tidak menjamin proses dan penggunaan informasi", "Benar untuk semua proyek", "Benar jika model berwarna", "Keliru karena BIM tidak memakai software"],
+    "answer_index": 0, "explanation": "Aplikasi mendukung produksi, tetapi BIM juga mencakup tujuan, proses, data, peran, dan keputusan."
+  },
+  {
+    "id": "BM-086", "domain": "misconceptions", "level": "basic", "type": "single",
+    "prompt": "Pernyataan yang paling tepat tentang detail model adalah...",
+    "choices": ["Semakin detail selalu semakin baik", "Detail harus sesuai tujuan penggunaan", "Detail visual membuktikan status", "Semua use membutuhkan detail yang sama"],
+    "answer_index": 1, "explanation": "Detail perlu cukup dan dapat dipelihara untuk keputusan tertentu, bukan dimaksimalkan tanpa tujuan."
+  },
+  {
+    "id": "BM-087", "domain": "misconceptions", "level": "basic", "type": "single",
+    "prompt": "CDE pada tingkat mindset paling tepat dipahami sebagai...",
+    "choices": ["Satu merek aplikasi", "Pendekatan terkelola untuk informasi bersama yang didukung proses dan teknologi", "Server penyimpanan tanpa aturan", "Folder pribadi modeller"],
+    "answer_index": 1, "explanation": "CDE bukan sekadar lokasi; nilai utamanya berasal dari proses, tanggung jawab, status, dan kendali informasi."
+  },
+  {
+    "id": "BM-088", "domain": "misconceptions", "level": "basic", "type": "single",
+    "prompt": "Anggapan bahwa BIM hanya pekerjaan modeller mengabaikan...",
+    "choices": ["Kebutuhan render", "Ukuran perangkat keras", "Peran pihak yang menentukan, memeriksa, mengotorisasi, dan memakai informasi", "Pilihan shortcut software"],
+    "answer_index": 2, "explanation": "BIM membutuhkan kontribusi banyak fungsi karena informasi diproduksi dan digunakan oleh berbagai pihak."
+  },
+  {
+    "id": "BM-089", "domain": "misconceptions", "level": "intermediate", "type": "single",
+    "prompt": "Seseorang memilih file terbaru dari chat karena menganggap pasti berlaku. Koreksi terbaik adalah...",
+    "choices": ["Chat selalu menjadi sumber resmi", "Tanggal file membuktikan otorisasi", "Periksa status, versi, sumber, dan tujuan rilis", "Pilih file dengan nama terpanjang"],
+    "answer_index": 2, "explanation": "Kebaruan teknis tidak membuktikan kewenangan atau kesesuaian penggunaan."
+  },
+  {
+    "id": "BM-090", "domain": "misconceptions", "level": "intermediate", "type": "single",
+    "prompt": "Tim menyebut CDE berhasil karena semua file tersimpan pada satu server, walau status dan approval tidak jelas. Penilaian yang tepat adalah...",
+    "choices": ["Berhasil karena penyimpanan terpusat sudah cukup", "Berhasil jika server cepat", "Gagal hanya jika file hilang", "Belum terkelola karena proses dan kewenangan informasi belum jelas"],
+    "answer_index": 3, "explanation": "Pusat penyimpanan membantu, tetapi CDE memerlukan aturan alur, status, tanggung jawab, dan penggunaan."
+  },
+  {
+    "id": "BM-091", "domain": "misconceptions", "level": "intermediate", "type": "single",
+    "prompt": "Model terlihat realistis sehingga pengguna menganggap semua datanya benar. Respons terbaik adalah...",
+    "choices": ["Setuju karena visual membuktikan kualitas", "Tambah render agar lebih yakin", "Hapus semua atribut", "Pisahkan kualitas visual dari verifikasi data dan status"],
+    "answer_index": 3, "explanation": "Penampilan tidak membuktikan akurasi, kelengkapan, atau kewenangan informasi."
+  },
+  {
+    "id": "BM-092", "domain": "misconceptions", "level": "intermediate", "type": "single",
+    "prompt": "Pernyataan “BIM menambah beban kerja” paling baik ditanggapi dengan...",
+    "choices": ["BIM menambah disiplin informasi, tetapi effort harus diarahkan pada pengurangan risiko dan kebutuhan nyata", "BIM tidak membutuhkan pekerjaan tambahan apa pun", "Semua proses lama harus dipertahankan", "Detail maksimum selalu membayar effort"],
+    "answer_index": 0, "explanation": "BIM memang memerlukan disiplin, namun ruang lingkupnya harus proporsional dan dikaitkan dengan manfaat keputusan."
+  },
+  {
+    "id": "BM-093", "domain": "misconceptions", "level": "intermediate", "type": "single",
+    "prompt": "Seorang pemimpin menilai staf BIM hanya dari kecepatan software. Ukuran tambahan yang paling penting adalah...",
+    "choices": ["Kemampuan memahami tujuan, kualitas informasi, dan kolaborasi", "Jumlah shortcut yang dihafal", "Kecepatan membuat render", "Banyaknya aplikasi yang terpasang"],
+    "answer_index": 0, "explanation": "Kompetensi BIM membutuhkan judgment dan perilaku profesional dalam mengelola informasi, bukan hanya keterampilan alat."
+  },
+  {
+    "id": "BM-094", "domain": "misconceptions", "level": "advanced", "type": "single",
+    "prompt": "Proyek mengklaim “full BIM” karena memakai 10D, tetapi tidak dapat menjelaskan use atau kebutuhan informasinya. Evaluasi terbaik adalah...",
+    "choices": ["Klaim pasti benar karena dimensinya tinggi", "Label dimensi tidak membuktikan value tanpa definisi dan tujuan", "Proyek harus menambah 11D", "Semua dimensi di atas 5D dilarang"],
+    "answer_index": 1, "explanation": "Dimensi adalah shorthand; kematangan terlihat dari kejelasan use, kebutuhan, proses, dan hasil keputusan."
+  },
+  {
+    "id": "BM-095", "domain": "misconceptions", "level": "advanced", "type": "single",
+    "prompt": "Manajer meminta seluruh disiplin memakai satu software agar kolaborasi otomatis berhasil. Tanggapan paling tepat adalah...",
+    "choices": ["Satu software menjamin semua informasi valid", "Kesamaan alat dapat membantu, tetapi proses, tanggung jawab, dan pertukaran tetap harus disepakati", "Kolaborasi tidak membutuhkan data", "Setiap disiplin harus bekerja sendiri"],
+    "answer_index": 1, "explanation": "Kolaborasi ditentukan oleh cara kerja dan kendali informasi; kesamaan alat hanyalah salah satu faktor pendukung."
+  },
+  {
+    "id": "BM-096", "domain": "misconceptions", "level": "advanced", "type": "single",
+    "prompt": "Tim percaya model yang lolos clash detection pasti siap dibangun. Kekeliruan utamanya adalah...",
+    "choices": ["Clash detection tidak pernah berguna", "Model harus selalu dicetak", "Satu jenis pemeriksaan dianggap membuktikan seluruh kualitas dan kelayakan penggunaan", "Koordinasi hanya boleh dilakukan manual"],
+    "answer_index": 2, "explanation": "Clash detection menilai aspek tertentu; data, status, constructability, dan kewenangan tetap perlu diperiksa sesuai tujuan."
+  }
+]

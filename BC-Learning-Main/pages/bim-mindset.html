@@ -1,630 +1,590 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 
 <head>
     <meta charset="utf-8">
     <title>BIM NKE : BIM Mindset</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <meta content="" name="keywords">
-    <meta content="" name="description">
+    <meta content="BIM mindset, informasi proyek, BIM use, nilai BIM" name="keywords">
+    <meta content="Memahami BIM sebagai proses kolaboratif berbasis informasi untuk mendukung keputusan proyek." name="description">
 
-    <!-- Favicon -->
     <link href="/img/icons/trimmed/main_ico_bcl.ico" rel="icon">
-
-    <!-- Google Web Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Nunito:wght@600;700;800&display=swap"
-        rel="stylesheet">
-
-    <!-- Icon Font Stylesheet -->
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
-
-    <!-- Libraries Stylesheet -->
     <link href="../lib/animate/animate.min.css" rel="stylesheet">
     <link href="../lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-
-    <!-- Customized Bootstrap Stylesheet -->
     <link href="../css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Template Stylesheet -->
     <link href="../css/style.css?v=20260518b" rel="stylesheet">
-
     <script src="../js/loadComponents.js?v=20260518b"></script>
 
     <style>
-        .manajemen-info-header {
-            text-align: center;
-            margin: 0;
-            padding: clamp(1.4rem, 3.6vw, 2.2rem) 1rem 0.8rem;
-            color: #333;
-            border-radius: 0;
-            background: #f8f9fa;
+        :root {
+            --mindset-orange: #fb873f;
+            --mindset-orange-dark: #d96620;
+            --mindset-ink: #181d38;
+            --mindset-copy: #4f566b;
+            --mindset-soft: #fff7f1;
+            --mindset-line: rgba(24, 29, 56, 0.1);
+        }
+
+        .mindset-hero {
             width: 100vw;
             margin-left: calc(-50vw + 50%);
-            position: relative;
-            top: 0;
+            padding: clamp(1.6rem, 3vw, 2.4rem) 1rem;
+            background: linear-gradient(125deg, #fff8f3 0%, #f8f9fa 58%, #fff 100%);
+            border-bottom: 1px solid var(--mindset-line);
         }
 
-        .manajemen-info-header h1 {
-            font-size: 2rem;
+        .mindset-hero__inner {
+            width: min(1120px, calc(100% - 2rem));
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: minmax(0, 1.45fr) minmax(260px, 0.55fr);
+            gap: clamp(1.25rem, 3vw, 2.5rem);
+            align-items: center;
+        }
+
+        .mindset-kicker {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.55rem;
+            color: var(--mindset-orange-dark);
             font-weight: 700;
-            margin-bottom: 5px;
-            color: #333;
+            letter-spacing: 0.08em;
             text-transform: uppercase;
-            letter-spacing: 2px;
-            text-align: center;
+            font-size: 0.78rem;
         }
 
-        .manajemen-info-header p {
-            font-size: 0.95rem;
-            color: #666;
+        .mindset-hero h1 {
+            margin: 0 0 0.65rem;
+            color: var(--mindset-ink);
+            font-size: clamp(2rem, 4vw, 3rem);
+            line-height: 1.08;
+            letter-spacing: -0.03em;
             text-transform: none;
-            margin-bottom: 0;
+        }
+
+        .mindset-hero__lead {
+            max-width: 760px;
+            margin: 0;
+            color: var(--mindset-copy);
+            font-size: clamp(1rem, 1.8vw, 1.14rem);
+            line-height: 1.65;
+        }
+
+        .mindset-hero__signal {
+            margin: 0.85rem 0 0;
+            padding-left: 0.85rem;
+            border-left: 3px solid var(--mindset-orange);
+            color: var(--mindset-ink);
+            font-weight: 600;
+        }
+
+        .mindset-mini-flow {
+            display: grid;
+            grid-template-columns: repeat(5, minmax(0, 1fr));
+            gap: 0.35rem;
+            align-items: center;
+        }
+
+        .mindset-mini-flow__step {
+            min-width: 0;
+            padding: 0.65rem 0.25rem;
+            background: #fff;
+            border: 1px solid rgba(251, 135, 63, 0.22);
+            border-radius: 10px;
+            color: var(--mindset-ink);
+            text-align: center;
+            font-size: 0.72rem;
+            font-weight: 700;
+            box-shadow: 0 8px 18px rgba(24, 29, 56, 0.05);
+        }
+
+        .mindset-mini-flow__step i {
+            display: block;
+            margin-bottom: 0.3rem;
+            color: var(--mindset-orange);
+            font-size: 1rem;
+        }
+
+        .mindset-main {
+            padding-top: clamp(2.25rem, 5vw, 4rem);
+            padding-bottom: 4rem;
+        }
+
+        .mindset-section {
+            margin-bottom: clamp(2.5rem, 6vw, 4.75rem);
+            scroll-margin-top: 90px;
+        }
+
+        .mindset-section__heading {
+            max-width: 820px;
+            margin: 0 auto 1.6rem;
             text-align: center;
         }
 
-        .opening-statement {
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: #fb873f;
-            text-align: center;
-            margin: 2rem 0;
-            padding: 2rem;
-            background: rgba(251, 135, 63, 0.1);
-            border-radius: 15px;
-            border-left: 6px solid #fb873f;
+        .mindset-section__heading h2 {
+            margin-bottom: 0.65rem;
+            color: var(--mindset-ink);
+            font-size: clamp(1.55rem, 3vw, 2.15rem);
+        }
+
+        .mindset-section__heading p {
+            margin-bottom: 0;
+            color: var(--mindset-copy);
+            line-height: 1.7;
+        }
+
+        .mindset-grid {
+            display: grid;
+            gap: 1rem;
+        }
+
+        .mindset-grid--five { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+        .mindset-grid--four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+        .mindset-grid--three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+        .mindset-card {
+            height: 100%;
+            padding: 1.25rem;
+            background: #fff;
+            border: 1px solid var(--mindset-line);
+            border-radius: 14px;
+            box-shadow: 0 10px 26px rgba(24, 29, 56, 0.055);
+        }
+
+        .mindset-card__icon {
+            width: 2.75rem;
+            height: 2.75rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 0.85rem;
+            border-radius: 12px;
+            background: var(--mindset-soft);
+            color: var(--mindset-orange-dark);
+            font-size: 1.15rem;
+        }
+
+        .mindset-card h3 {
+            margin-bottom: 0.5rem;
+            color: var(--mindset-ink);
+            font-size: 1.05rem;
+        }
+
+        .mindset-card p,
+        .mindset-card li {
+            color: var(--mindset-copy);
+            font-size: 0.94rem;
             line-height: 1.6;
         }
 
-        .content-explanation,
-        .example,
-        .quick-checklist {
-            margin-bottom: 2rem;
+        .mindset-card p:last-child,
+        .mindset-card ul:last-child { margin-bottom: 0; }
+
+        .mindset-principle {
+            padding: clamp(1.4rem, 3vw, 2rem);
+            border-radius: 16px;
+            background: var(--mindset-soft);
+            border-left: 5px solid var(--mindset-orange);
         }
 
-        .aha-statement {
-            font-size: 1.3rem;
-            font-weight: 600;
-            color: #fb873f;
-            text-align: center;
-            margin: 3rem 0;
-            padding: 1.5rem;
-            background: rgba(251, 135, 63, 0.1);
-            border-radius: 10px;
-            border-left: 4px solid #fb873f;
+        .mindset-principle strong { color: var(--mindset-ink); }
+
+        .mindset-balance {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
         }
 
-        .closing-transition {
-            font-size: 1.1rem;
-            font-weight: 500;
-            color: #555;
+        .mindset-balance__item {
+            padding: 1.2rem;
+            border-radius: 13px;
+            background: #fff;
+            border: 1px solid var(--mindset-line);
+        }
+
+        .mindset-balance__item--risk { border-top: 4px solid #dc3545; }
+        .mindset-balance__item--target { border-top: 4px solid #198754; }
+
+        .mindset-lifecycle {
+            display: grid;
+            grid-template-columns: repeat(8, minmax(100px, 1fr));
+            gap: 0.7rem;
+            overflow-x: auto;
+            padding: 0.35rem 0.15rem 0.8rem;
+        }
+
+        .mindset-lifecycle__step {
+            position: relative;
+            min-width: 100px;
+            padding: 1rem 0.7rem;
             text-align: center;
-            margin: 3rem 0;
-            padding: 1.5rem;
+            background: #fff;
+            border: 1px solid var(--mindset-line);
+            border-radius: 13px;
+        }
+
+        .mindset-lifecycle__step:not(:last-child)::after {
+            content: "\2192";
+            position: absolute;
+            top: 50%;
+            right: -0.58rem;
+            z-index: 2;
+            color: var(--mindset-orange-dark);
+            font-weight: 800;
+            transform: translateY(-50%);
+        }
+
+        .mindset-lifecycle__step i {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--mindset-orange);
+        }
+
+        .mindset-lifecycle__step strong {
+            display: block;
+            margin-bottom: 0.25rem;
+            color: var(--mindset-ink);
+            font-size: 0.88rem;
+        }
+
+        .mindset-lifecycle__step span {
+            color: var(--mindset-copy);
+            font-size: 0.76rem;
+            line-height: 1.35;
+        }
+
+        .mindset-comparison {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1rem;
+        }
+
+        .mindset-comparison__panel {
+            padding: 1.35rem;
+            border-radius: 15px;
+            border: 1px solid var(--mindset-line);
+        }
+
+        .mindset-comparison__panel--unmanaged { background: #fff8f8; }
+        .mindset-comparison__panel--managed { background: #f5fbf8; }
+
+        .mindset-comparison ul { padding-left: 1.2rem; margin-bottom: 0; }
+        .mindset-comparison li { margin-bottom: 0.55rem; color: var(--mindset-copy); }
+        .mindset-dimension-core .mindset-card { border-top: 4px solid var(--mindset-orange); }
+
+        .mindset-dimension-label {
+            display: inline-block;
+            margin-bottom: 0.65rem;
+            color: var(--mindset-orange-dark);
+            font-size: 1.5rem;
+            font-weight: 800;
+        }
+
+        .mindset-beyond {
+            margin-top: 1rem;
+            padding: 1.35rem;
+            border: 1px dashed rgba(24, 29, 56, 0.25);
+            border-radius: 14px;
             background: #f8f9fa;
-            border-radius: 10px;
         }
 
-        .closing-transition a {
-            color: #fb873f;
-            text-decoration: none;
+        .mindset-beyond p:last-child { margin-bottom: 0; }
+
+        .mindset-misconceptions {
+            display: grid;
+            gap: 0.65rem;
+            max-width: 920px;
+            margin: 0 auto;
+        }
+
+        .mindset-misconceptions details {
+            background: #fff;
+            border: 1px solid var(--mindset-line);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .mindset-misconceptions summary {
+            padding: 1rem 1.15rem;
+            color: var(--mindset-ink);
+            cursor: pointer;
+            font-weight: 700;
+        }
+
+        .mindset-misconceptions details[open] summary {
+            color: var(--mindset-orange-dark);
+            background: var(--mindset-soft);
+        }
+
+        .mindset-misconceptions p {
+            padding: 0 1.15rem 1rem;
+            margin: 0;
+            color: var(--mindset-copy);
+            line-height: 1.65;
+        }
+
+        .mindset-references a,
+        .mindset-next a {
+            color: var(--mindset-orange-dark);
             font-weight: 600;
+            text-decoration: none;
         }
 
-        .closing-transition a:hover {
-            text-decoration: underline;
+        .mindset-references a:hover,
+        .mindset-next a:hover { text-decoration: underline; }
+
+        .mindset-summary {
+            margin-bottom: 2.75rem;
+            padding: 1.5rem;
+            text-align: center;
+            background: var(--mindset-ink);
+            color: #fff;
+            border-radius: 16px;
+            font-size: clamp(1.05rem, 2vw, 1.25rem);
+            font-weight: 700;
+            line-height: 1.6;
         }
 
-        /* Quiz Mindset Custom Styles */
+        .quiz-mindset-section { margin-bottom: 3rem; }
+        .quiz-mindset-section > h2 { color: var(--mindset-orange-dark); }
+
+        #quiz-container {
+            max-width: 820px;
+            margin: 0 auto;
+            border: 1px solid var(--mindset-line) !important;
+            border-radius: 14px !important;
+            box-shadow: 0 12px 30px rgba(24, 29, 56, 0.08) !important;
+        }
+
+        #start-quiz-btn,
+        #next-btn { background: var(--mindset-orange); border-color: var(--mindset-orange); }
+
+        #start-quiz-btn:hover,
+        #next-btn:hover { background: var(--mindset-orange-dark); border-color: var(--mindset-orange-dark); }
+
+        .quiz-choice-label,
+        #choices-container .form-check-label,
+        #choices-container .form-check { text-align: left !important; justify-content: flex-start !important; }
+
         .quiz-choice-label {
-            text-align: left !important;
             display: inline-block !important;
-            margin-left: 8px !important;
             width: auto !important;
+            margin-left: 8px !important;
             white-space: normal !important;
         }
 
-        /* Override Bootstrap form-check centering */
-        #choices-container .form-check-label {
-            text-align: left !important;
-            justify-content: flex-start !important;
+        #navigation-buttons {
+            justify-content: center !important;
         }
 
-        #choices-container .form-check {
-            text-align: left !important;
-            justify-content: flex-start !important;
+        #navigation-buttons .btn {
+            min-width: 120px;
         }
 
-        .dimension-spectrum {
-            margin: 2.5rem 0;
+        .mindset-next {
             padding: 1.5rem;
+            text-align: center;
             background: #f8f9fa;
             border-radius: 14px;
         }
 
-        .dimension-spectrum h2,
-        .dimension-spectrum h3 {
-            color: #fb873f;
-            margin-bottom: 1rem;
-        }
-
-        .dimension-intro {
-            background: rgba(251, 135, 63, 0.08);
-            border-left: 4px solid #fb873f;
-            border-radius: 10px;
-            padding: 1rem 1.25rem;
-            margin-bottom: 1.5rem;
-        }
-
-        .dimension-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 1rem;
-            margin-top: 1.25rem;
-        }
-
-        .dimension-card {
-            background: #fff;
-            border: 1px solid rgba(24, 29, 56, 0.08);
-            border-radius: 12px;
-            padding: 1.1rem;
-            box-shadow: 0 8px 18px rgba(24, 29, 56, 0.06);
-            height: 100%;
-        }
-
-        .dimension-head {
-            text-align: center;
-            margin-bottom: 0.9rem;
-        }
-
-        .dimension-orb {
-            width: 132px;
-            height: 132px;
-            border-radius: 50%;
-            margin: 0 auto 0.9rem;
+        .mindset-next__links {
             display: flex;
-            flex-direction: column;
-            align-items: center;
+            flex-wrap: wrap;
             justify-content: center;
-            text-align: center;
-            gap: 0.2rem;
-            padding: 0.9rem;
-            box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.55), 0 10px 22px rgba(24, 29, 56, 0.08);
+            gap: 0.55rem 1rem;
         }
 
-        .dimension-orb.d3 {
-            background: radial-gradient(circle at top, #fff3eb 0%, #ffe4d2 100%);
-            color: #f97316;
+        @media (max-width: 991.98px) {
+            .mindset-hero__inner { grid-template-columns: 1fr; }
+            .mindset-grid--five, .mindset-grid--four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .mindset-lifecycle { grid-template-columns: repeat(4, minmax(130px, 1fr)); }
+            .mindset-lifecycle__step:nth-child(4)::after { display: none; }
         }
 
-        .dimension-orb.d4 {
-            background: radial-gradient(circle at top, #fff4ea 0%, #ffd9bf 100%);
-            color: #ea580c;
+        @media (max-width: 767.98px) {
+            .mindset-main { padding-top: 2rem; }
+            .mindset-grid--three, .mindset-comparison, .mindset-balance { grid-template-columns: 1fr; }
+            .mindset-lifecycle { grid-template-columns: repeat(2, minmax(130px, 1fr)); overflow: visible; }
+            .mindset-lifecycle__step:nth-child(even)::after { display: none; }
         }
 
-        .dimension-orb.d5 {
-            background: radial-gradient(circle at top, #eefaf7 0%, #cceee2 100%);
-            color: #059669;
-        }
-
-        .dimension-orb.d6 {
-            background: radial-gradient(circle at top, #eef6ff 0%, #d6e8ff 100%);
-            color: #2563eb;
-        }
-
-        .dimension-orb.d7 {
-            background: radial-gradient(circle at top, #f5f2ff 0%, #e3dbff 100%);
-            color: #7c3aed;
-        }
-
-        .dimension-orb.d8 {
-            background: radial-gradient(circle at top, #eefbf4 0%, #d4f2df 100%);
-            color: #16a34a;
-        }
-
-        .dimension-orb.d9 {
-            background: radial-gradient(circle at top, #fff5f5 0%, #ffdcdc 100%);
-            color: #dc2626;
-        }
-
-        .dimension-orb.d10 {
-            background: radial-gradient(circle at top, #f7f7ff 0%, #e4e7ff 100%);
-            color: #4f46e5;
-        }
-
-        .dimension-level {
-            font-size: 1.35rem;
-            font-weight: 800;
-            line-height: 1;
-        }
-
-        .dimension-icon {
-            font-size: 1.8rem;
-            line-height: 1;
-        }
-
-        .dimension-axis {
-            display: block;
-            font-size: 0.82rem;
-            font-weight: 700;
-            line-height: 1.2;
-            text-transform: uppercase;
-            letter-spacing: 0.06em;
-        }
-
-        .dimension-card h4 {
-            font-size: 1.05rem;
-            margin-bottom: 0.65rem;
-            color: #181d38;
-            font-weight: 700;
-            text-align: center;
-        }
-
-        .dimension-card p {
-            text-align: justify;
-        }
-
-        .dimension-card p:last-child {
-            margin-bottom: 0;
-        }
-
-        .dimension-note {
-            margin-top: 1.25rem;
-            padding: 1rem 1.25rem;
-            background: #fff;
-            border-radius: 12px;
-            border: 1px solid rgba(24, 29, 56, 0.08);
-        }
-
-        .dimension-note p:last-child,
-        .dimension-references ul {
-            margin-bottom: 0;
-        }
-
-        .dimension-references {
-            margin-top: 1.5rem;
-            font-size: 0.95rem;
-        }
-
-        .dimension-references a {
-            color: #fb873f;
-            text-decoration: none;
-        }
-
-        .dimension-references a:hover {
-            text-decoration: underline;
+        @media (max-width: 575.98px) {
+            .mindset-hero { padding: 1.35rem 0.25rem; }
+            .mindset-mini-flow { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+            .mindset-grid--five, .mindset-grid--four, .mindset-lifecycle { grid-template-columns: 1fr; }
+            .mindset-lifecycle__step::after { display: none; }
+            #quiz-container .card-body { padding: 1.15rem !important; }
         }
     </style>
 </head>
 
 <body>
-
-    <!-- Navbar Start -->
     <div id="navbar-container"></div>
-    <!-- Navbar End -->
 
-    <!-- Header Start -->
-    <div class="manajemen-info-header">
-        <h1><i class="fas fa-brain me-3"></i>BIM Mindset</h1>
-        <p>Mengenal mindset BIM sebagai dasar sebelum mempelajari hal teknis</p>
-    </div>
-    <!-- Header End -->
-
-    <!-- Content Start -->
-    <div class="container-xxl py-5">
-        <div class="container">
-            <div class="row g-5">
-                <div class="col-lg-12 wow fadeInUp" data-wow-delay="0.3s">
-
-                    <p class="opening-statement">
-                        BIM bukan tentang menggambar 3D.<br>
-                        BIM adalah tentang memastikan informasi proyek tidak dipakai secara salah.
-                    </p>
-
-                    <section class="content-explanation">
-                        <h2>Apa BIM (dan Apa yang Bukan)</h2>
-                        <p>BIM adalah pendekatan kerja untuk mengelola informasi proyek secara terstruktur, kolaboratif, dan dapat ditelusuri. Model 3D hanya salah satu media untuk menyimpan dan menghubungkan informasi; nilai BIM muncul ketika informasi itu membantu koordinasi, kontrol risiko, dan keputusan proyek.</p>
-                        <ul>
-                            <li>BIM bukan software</li>
-                            <li>BIM bukan visualisasi</li>
-                            <li>BIM bukan pengganti engineer</li>
-                            <li>BIM adalah sistem pengelolaan informasi proyek</li>
-                            <li>Jika BIM masih dipahami hanya sebagai software, maka pemahaman tentang BIM belum utuh.</li>
-                        </ul>
-
-                        <h2>Model, Proses, Data, Use, dan Value</h2>
-                        <p>Agar tidak salah kaprah, BIM perlu dibaca sebagai rangkaian yang saling terhubung.</p>
-                        <ul>
-                            <li><strong>BIM model:</strong> wadah digital yang berisi geometri dan informasi sesuai kebutuhan proyek.</li>
-                            <li><strong>BIM process:</strong> alur kerja untuk membuat, memeriksa, menyetujui, membagikan, dan memakai informasi.</li>
-                            <li><strong>BIM data:</strong> informasi seperti status, versi, parameter, kuantitas, spesifikasi, jadwal, dan catatan perubahan.</li>
-                            <li><strong>BIM use:</strong> tujuan pemakaian, misalnya koordinasi desain, quantity takeoff, 4D planning, review konstruksi, atau as-built record.</li>
-                            <li><strong>BIM value:</strong> manfaat operasional yang muncul ketika keputusan lebih cepat diverifikasi, risiko salah informasi turun, dan bukti kerja lebih mudah ditelusuri.</li>
-                        </ul>
-
-                        <h2>BIM Harus Terkait Tujuan Proyek</h2>
-                        <p>Tidak semua proyek membutuhkan tingkat detail, tools, atau alur BIM yang sama. Tujuan proyek harus menentukan informasi apa yang dibutuhkan, siapa yang menyiapkan, kapan diserahkan, bagaimana diverifikasi, dan untuk keputusan apa informasi itu dipakai.</p>
-                        <ul>
-                            <li>Jika tujuannya koordinasi, model harus cukup untuk menemukan konflik antar disiplin.</li>
-                            <li>Jika tujuannya pengadaan, informasi kuantitas dan spesifikasi harus tervalidasi.</li>
-                            <li>Jika tujuannya progres konstruksi, model perlu terhubung dengan WBS, schedule, dan bukti lapangan.</li>
-                            <li>Jika tujuannya handover, data aset dan status akhir harus disiapkan sejak proses delivery, bukan hanya di akhir proyek.</li>
-                        </ul>
-
-                        <h2>Masalah Proyek yang Sering Disalahpahami</h2>
-                        <ul>
-                            <li>rework</li>
-                            <li>kesalahan pemesanan material</li>
-                            <li>revisi yang berulang</li>
-                            <li>keputusan yang tidak konsisten</li>
-                            <li>Masalah proyek sering bukan salah orang, tetapi salah informasi yang dipakai di waktu
-                                yang salah.</li>
-                        </ul>
-
-                        <h2>BIM sebagai Sistem Informasi Proyek</h2>
-                        <ul>
-                            <li>informasi memiliki status</li>
-                            <li>informasi memiliki alur</li>
-                            <li>informasi memiliki penanggung jawab</li>
-                            <li>informasi memiliki konsekuensi</li>
-                            <li>Dalam BIM, fokus utamanya bukan pada siapa yang memproduksi informasi, tetapi pada
-                                apakah informasi tersebut sudah dapat digunakan.</li>
-                        </ul>
-
-                        <h2>Konvensional vs BIM (Tanpa Merendahkan)</h2>
-                        <p><strong>Konvensional:</strong></p>
-                        <ul>
-                            <li>lebih bergantung pada pengalaman individu</li>
-                            <li>masih banyak asumsi yang tidak terdokumentasi</li>
-                        </ul>
-                        <p><strong>BIM:</strong></p>
-                        <ul>
-                            <li>aturan dinyatakan secara jelas</li>
-                            <li>dasar keputusan dapat ditelusuri</li>
-                            <li>BIM tidak dibuat karena engineer tidak kompeten, tetapi karena proyek terlalu kompleks
-                                untuk bergantung pada ingatan manusia.</li>
-                        </ul>
-
-                        <h2>Kesalahpahaman Umum tentang BIM</h2>
-                        <ul>
-                            <li>"BIM menambah beban kerja" &rarr; Yang bertambah sebenarnya adalah disiplin pengelolaan informasi.</li>
-                            <li>"BIM terlalu rumit" &rarr; Yang sering lebih mahal justru dampak dari kesalahan informasi.</li>
-                            <li>"Tanpa BIM proyek tetap bisa berjalan" &rarr; Proyek yang berjalan belum tentu dikelola secara terkendali.</li>
-                            <li>"Semua harus 3D" &rarr; Tidak semua keputusan membutuhkan model detail; yang penting adalah informasi yang tepat untuk tujuan yang tepat.</li>
-                            <li>"Model Revit otomatis benar" &rarr; Model tetap harus diperiksa, disetujui, dan diberi status sebelum dipakai.</li>
-                            <li>"BIM hanya tugas modeller" &rarr; BIM melibatkan engineer, planner, QS, QA/QC, site team, project manager, dan manajemen.</li>
-                            <li>Proyek bisa selesai tanpa BIM, tetapi biaya kesalahan sering tidak pernah dicatat
-                                sebagai kegagalan.</li>
-                        </ul>
-
-                        <h2>Kenapa BIM Penting untuk Kontraktor</h2>
-                        <ul>
-                            <li>pengendalian waktu</li>
-                            <li>pengendalian biaya</li>
-                            <li>pengendalian mutu</li>
-                            <li>pengelolaan klaim</li>
-                            <li>reputasi perusahaan</li>
-                            <li>Semakin besar proyek, semakin mahal satu kesalahan informasi.</li>
-                        </ul>
-                    </section>
-
-                    <section class="dimension-spectrum">
-                        <h2>Memahami Dimensi BIM dengan Cara yang Mudah</h2>
-                        <div class="dimension-intro">
-                            <p>Dimensi BIM sebaiknya dipahami sebagai cara membaca penggunaan informasi, bukan sebagai tujuan utama BIM.</p>
-                            <p><strong>Cara paling mudah memahami dimensi BIM adalah dengan mengubahnya menjadi pertanyaan.</strong></p>
-                            <p class="mb-0">3D bukan sekadar model, tetapi jawaban atas apa yang dibangun. Setelah itu, setiap dimensi menambahkan lapisan informasi baru: kapan dibangun, berapa biayanya, seberapa baik performanya, sampai bagaimana aset itu dikelola setelah selesai.</p>
-                        </div>
-
-                        <div class="dimension-grid">
-                            <article class="dimension-card">
-                                <div class="dimension-head">
-                                    <div class="dimension-orb d3">
-                                        <span class="dimension-level">3D</span>
-                                        <i class="fas fa-cube dimension-icon" aria-hidden="true"></i>
-                                        <span class="dimension-axis">WHAT</span>
-                                    </div>
-                                </div>
-                                <h4>Apa yang dibangun</h4>
-                                <p>3D menjelaskan bentuk, lokasi, dan hubungan geometrik elemen proyek. Ini adalah gambaran visual dan spasial dari obyek yang akan dibangun.</p>
-                            </article>
-                            <article class="dimension-card">
-                                <div class="dimension-head">
-                                    <div class="dimension-orb d4">
-                                        <span class="dimension-level">4D</span>
-                                        <i class="fas fa-calendar-alt dimension-icon" aria-hidden="true"></i>
-                                        <span class="dimension-axis">WHEN</span>
-                                    </div>
-                                </div>
-                                <h4>Kapan dibangun</h4>
-                                <p>4D menambahkan waktu ke dalam model: urutan kerja, jadwal, tahapan pelaksanaan, dan simulasi progres konstruksi.</p>
-                            </article>
-                            <article class="dimension-card">
-                                <div class="dimension-head">
-                                    <div class="dimension-orb d5">
-                                        <span class="dimension-level">5D</span>
-                                        <i class="fas fa-calculator dimension-icon" aria-hidden="true"></i>
-                                        <span class="dimension-axis">HOW MUCH</span>
-                                    </div>
-                                </div>
-                                <h4>Berapa biayanya</h4>
-                                <p>5D menghubungkan model dengan kuantitas, harga, dan perubahan biaya agar dampak keputusan desain bisa terlihat lebih cepat.</p>
-                            </article>
-                            <article class="dimension-card">
-                                <div class="dimension-head">
-                                    <div class="dimension-orb d6">
-                                        <span class="dimension-level">6D</span>
-                                        <i class="fas fa-tachometer-alt dimension-icon" aria-hidden="true"></i>
-                                        <span class="dimension-axis">HOW GOOD</span>
-                                    </div>
-                                </div>
-                                <h4>Seberapa bagus performanya</h4>
-                                <p>6D membantu membaca kualitas performa bangunan, misalnya efisiensi energi, keberlanjutan, dan kualitas kinerja aset selama siklus hidupnya.</p>
-                            </article>
-                            <article class="dimension-card">
-                                <div class="dimension-head">
-                                    <div class="dimension-orb d7">
-                                        <span class="dimension-level">7D</span>
-                                        <i class="fas fa-tools dimension-icon" aria-hidden="true"></i>
-                                        <span class="dimension-axis">HOW TO</span>
-                                    </div>
-                                </div>
-                                <h4>Bagaimana mengelolanya setelah jadi</h4>
-                                <p>7D terkait operasi dan facility management: data aset, perawatan, inspeksi, warranty, dan informasi yang dipakai setelah proyek selesai dibangun.</p>
-                            </article>
-                            <article class="dimension-card">
-                                <div class="dimension-head">
-                                    <div class="dimension-orb d8">
-                                        <span class="dimension-level">8D</span>
-                                        <i class="fas fa-globe-asia dimension-icon" aria-hidden="true"></i>
-                                        <span class="dimension-axis">HOW FAR</span>
-                                    </div>
-                                </div>
-                                <h4>Seberapa jauh dampaknya ke lingkungan sekitar</h4>
-                                <p>8D di halaman ini dipakai sebagai cara membaca dampak bangunan yang lebih luas, misalnya pengaruh lingkungan, sosial, dan jejak keberlanjutan di sekitarnya.</p>
-                            </article>
-                        </div>
-
-                        <div class="dimension-note">
-                            <h3>Spektrum Lanjutan: 9D dan 10D</h3>
-                            <p>Dalam praktik industri, definisi 8D, 9D, dan 10D belum selalu seragam antar negara, organisasi, dan vendor. Karena itu, cara paling aman adalah menganggap 3D-7D sebagai dimensi yang lebih umum dipakai, sedangkan 8D ke atas sebagai <strong>spektrum tambahan untuk membantu cara berpikir</strong>.</p>
-                            <div class="dimension-grid">
-                                <article class="dimension-card">
-                                    <div class="dimension-head">
-                                        <div class="dimension-orb d9">
-                                            <span class="dimension-level">9D</span>
-                                            <i class="fas fa-hard-hat dimension-icon" aria-hidden="true"></i>
-                                            <span class="dimension-axis">HOW SAFE</span>
-                                        </div>
-                                    </div>
-                                    <h4>Seberapa aman proses dan asetnya</h4>
-                                    <p>9D dapat dibaca sebagai lapisan informasi keselamatan dan risiko: keamanan pelaksanaan, keselamatan operasional, dan pengurangan potensi bahaya.</p>
-                                </article>
-                                <article class="dimension-card">
-                                    <div class="dimension-head">
-                                        <div class="dimension-orb d10">
-                                            <span class="dimension-level">10D</span>
-                                            <i class="fas fa-compass dimension-icon" aria-hidden="true"></i>
-                                            <span class="dimension-axis">HOW READY</span>
-                                        </div>
-                                    </div>
-                                    <h4>Seberapa siap aset menghadapi masa depan</h4>
-                                    <p>10D dapat dibaca sebagai kesiapan jangka panjang: adaptabilitas, ketahanan terhadap perubahan, dan kemampuan aset untuk tetap relevan sepanjang umur layan.</p>
-                                </article>
-                            </div>
-                            <p class="mt-3 mb-0">Untuk halaman mindset ini, yang paling penting bukan menghafal label atau mengejar jumlah dimensi sebanyak mungkin, tetapi memahami bahwa setiap dimensi BIM menambah satu pertanyaan manajemen yang harus dijawab dengan informasi yang benar.</p>
-                        </div>
-
-                        <div class="dimension-references">
-                            <h3>Catatan Rujukan</h3>
-                            <ul>
-                                <li><a href="https://www.autodesk.com/de/design-make/articles/what-is-bim" target="_blank" rel="noopener noreferrer">Autodesk: What is BIM? Digitales Planen einfach erklart</a> - menjelaskan spektrum 3D-8D dan mendefinisikan 3D-7D.</li>
-                                <li><a href="https://www.autodesk.com/solutions/5d-bim" target="_blank" rel="noopener noreferrer">Autodesk: What is 5D BIM?</a> - menegaskan 5D sebagai integrasi biaya ke model.</li>
-                                <li><a href="https://www.autodesk.com/content/autodesk/global/en/solutions/bim-facility-management.html" target="_blank" rel="noopener noreferrer">Autodesk: What is BIM for Facilities Management?</a> - memperkuat konteks 7D untuk operasi dan pengelolaan aset.</li>
-                                <li><a href="https://www.autodesk.com/solutions/aec/bim/benefits-of-bim" target="_blank" rel="noopener noreferrer">Autodesk: BIM Benefits</a> - menunjukkan kaitan BIM dengan sustainability, operations, dan lifecycle management.</li>
-                            </ul>
-                        </div>
-                    </section>
-
-                    <p class="aha-statement">
-                        BIM adalah cara kerja yang memastikan keputusan proyek diambil dari informasi yang benar, sah,
-                        dan terkini.
-                    </p>
-
-                    <!-- Quiz Mindset Section -->
-                    <section class="quiz-mindset-section">
-                        <h2 style="color: #fb873f; margin-bottom: 1rem;"><i class="fas fa-question-circle me-2"></i>Quiz
-                            Mindset</h2>
-                        <p style="margin-bottom: 2rem; color: #666;">Uji pemahaman Anda (mindset,
-                            bukan software).</p>
-
-                        <div id="quiz-container" class="card"
-                            style="max-width: 800px; margin: 0 auto; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border: none; border-radius: 10px;">
-                            <div class="card-body p-4">
-                                <div id="quiz-intro" class="text-center">
-                                    <button id="start-quiz-btn" class="btn btn-primary"
-                                        style="background: #fb873f; border: none; padding: 12px 30px; font-size: 1.1rem; border-radius: 25px;">Mulai
-                                        Quiz</button>
-                                </div>
-
-                                <div id="quiz-content" style="display: none;">
-                                    <div id="question-header" class="mb-3">
-                                        <div class="d-flex justify-content-between align-items-center">
-                                            <span id="question-counter" class="badge bg-secondary">Pertanyaan 1 dari
-                                                10</span>
-                                            <span id="question-level" class="badge bg-light text-muted"></span>
-                                        </div>
-                                    </div>
-
-                                    <div id="question-display" class="mb-4">
-                                        <h4 id="question-text" class="mb-3"></h4>
-                                        <div id="choices-container"></div>
-                                    </div>
-
-                                    <div id="navigation-buttons" class="d-flex justify-content-between">
-                                        <button id="prev-btn" class="btn btn-outline-secondary"
-                                            disabled>Sebelumnya</button>
-                                        <button id="next-btn" class="btn btn-primary" disabled
-                                            style="background: #fb873f; border: none;">Selanjutnya</button>
-                                    </div>
-                                </div>
-
-                                <div id="quiz-results" style="display: none;">
-                                    <div id="score-summary" class="text-center mb-4">
-                                        <h3 id="final-score" class="mb-2"></h3>
-                                        <p id="score-percentage" class="text-muted"></p>
-                                    </div>
-                                    <div id="results-review" class="mb-3"></div>
-                                    <div class="text-center">
-                                        <button id="retry-quiz-btn" class="btn btn-success">Coba Lagi</button>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
-
-                    <div class="closing-transition">
-                        <p>Jika BIM adalah sistem, maka kita perlu tahu siapa berperan apa, apa aturan mainnya, dan
-                            kapan informasi boleh dipakai.</p>
-                        <p>
-                            Lanjutkan ke:
-                            <a href="/pages/peran-role.html">Peran & Tanggung Jawab</a> |
-                            <a href="/pages/standards.html">Standar & Aturan Main</a> |
-                            <a href="/pages/manajemen-informasi-validity.html">Manajemen Informasi</a>
-                        </p>
-                    </div>
-                </div>
+    <header class="mindset-hero">
+        <div class="mindset-hero__inner">
+            <div>
+                <span class="mindset-kicker"><i class="fas fa-brain" aria-hidden="true"></i> BIM Mindset</span>
+                <h1>BIM adalah cara kerja untuk mengelola informasi.</h1>
+                <p class="mindset-hero__lead">BIM bukan sekadar membuat model 3D. BIM membantu tim membangun, mengelola, menghubungkan, dan menggunakan informasi sehingga keputusan proyek dibuat berdasarkan informasi yang tepat, pada waktu yang tepat, untuk tujuan yang tepat.</p>
+                <p class="mindset-hero__signal">Model yang terlihat benar belum tentu siap dipakai. Nilai BIM muncul ketika informasi dapat dipercaya, ditelusuri, dan digunakan sesuai tujuannya.</p>
+            </div>
+            <div class="mindset-mini-flow" aria-label="Alur singkat informasi BIM">
+                <div class="mindset-mini-flow__step"><i class="fas fa-bullseye" aria-hidden="true"></i>Need</div>
+                <div class="mindset-mini-flow__step"><i class="fas fa-pen" aria-hidden="true"></i>Produce</div>
+                <div class="mindset-mini-flow__step"><i class="fas fa-clipboard-check" aria-hidden="true"></i>Check</div>
+                <div class="mindset-mini-flow__step"><i class="fas fa-user-check" aria-hidden="true"></i>Authorize</div>
+                <div class="mindset-mini-flow__step"><i class="fas fa-play-circle" aria-hidden="true"></i>Use</div>
             </div>
         </div>
-    </div>
-    <!-- Content End -->
+    </header>
 
-        <!-- Footer Start -->
+    <main class="container-xxl mindset-main">
+        <div class="container">
+            <section class="mindset-section" aria-labelledby="building-blocks-title">
+                <div class="mindset-section__heading"><h2 id="building-blocks-title">Model, Data, Process, Use, dan Value</h2><p>Kelima unsur ini saling terhubung. Model menjadi wadah, data memberi makna, proses menjaga kendali, use menentukan tujuan, dan value terlihat pada keputusan proyek.</p></div>
+                <div class="mindset-grid mindset-grid--five">
+                    <article class="mindset-card"><span class="mindset-card__icon"><i class="fas fa-cube" aria-hidden="true"></i></span><h3>Model</h3><p>Representasi digital yang menghubungkan geometri, lokasi, dan hubungan spasial elemen proyek.</p></article>
+                    <article class="mindset-card"><span class="mindset-card__icon"><i class="fas fa-database" aria-hidden="true"></i></span><h3>Data</h3><p>Parameter, status, klasifikasi, kuantitas, spesifikasi, dan data jadwal yang memberi konteks pada model.</p></article>
+                    <article class="mindset-card"><span class="mindset-card__icon"><i class="fas fa-project-diagram" aria-hidden="true"></i></span><h3>Process</h3><p>Cara informasi dibuat, diperiksa, ditinjau, dibagikan, diotorisasi, dan diperbarui.</p></article>
+                    <article class="mindset-card"><span class="mindset-card__icon"><i class="fas fa-bullseye" aria-hidden="true"></i></span><h3>Use</h3><p>Tujuan pemakaian seperti koordinasi, QTO, 4D, constructability, atau handover.</p></article>
+                    <article class="mindset-card"><span class="mindset-card__icon"><i class="fas fa-chart-line" aria-hidden="true"></i></span><h3>Value</h3><p>Keputusan yang dapat diverifikasi, risiko informasi yang lebih rendah, dan bukti yang dapat ditelusuri.</p></article>
+                </div>
+            </section>
+
+            <section class="mindset-section" aria-labelledby="right-information-title">
+                <div class="mindset-section__heading"><h2 id="right-information-title">Informasi yang Tepat, Bukan Informasi Sebanyak Mungkin</h2></div>
+                <div class="mindset-principle">
+                    <p><strong>BIM tidak bertujuan membuat model sedetail mungkin.</strong> Informasi harus cukup untuk mendukung keputusan tertentu—tidak kurang, dan tidak berlebihan.</p>
+                    <div class="mindset-balance">
+                        <article class="mindset-balance__item mindset-balance__item--risk"><h3><i class="fas fa-exclamation-triangle text-danger me-2" aria-hidden="true"></i>Terlalu sedikit</h3><p class="mb-0">Keputusan berisiko karena geometri, atribut, status, atau bukti belum cukup untuk tujuan penggunaan.</p></article>
+                        <article class="mindset-balance__item mindset-balance__item--target"><h3><i class="fas fa-check-circle text-success me-2" aria-hidden="true"></i>Sesuai tujuan</h3><p class="mb-0">Informasi disiapkan secukupnya, dapat dipercaya, dan tersedia ketika pengguna membutuhkannya.</p></article>
+                    </div>
+                    <p class="mt-3 mb-0"><strong>Lebih detail tidak otomatis lebih baik.</strong> Yang lebih penting adalah apakah informasi yang tersedia tepat untuk tujuan penggunaannya.</p>
+                </div>
+            </section>
+
+            <section class="mindset-section" aria-labelledby="lifecycle-title">
+                <div class="mindset-section__heading"><h2 id="lifecycle-title">Siklus Hidup Informasi</h2><p>Informasi tidak langsung menjadi “benar” setelah dibuat. Ia bergerak melalui kebutuhan, produksi, pemeriksaan, otorisasi, penggunaan, perubahan, hingga serah terima.</p></div>
+                <div class="mindset-lifecycle" aria-label="Siklus hidup informasi BIM">
+                    <div class="mindset-lifecycle__step"><i class="fas fa-bullseye" aria-hidden="true"></i><strong>Need</strong><span>Tentukan keputusan yang perlu didukung.</span></div>
+                    <div class="mindset-lifecycle__step"><i class="fas fa-pen" aria-hidden="true"></i><strong>Produce</strong><span>Siapkan informasi sesuai kebutuhan.</span></div>
+                    <div class="mindset-lifecycle__step"><i class="fas fa-clipboard-check" aria-hidden="true"></i><strong>Check</strong><span>Periksa kelengkapan dan konsistensi.</span></div>
+                    <div class="mindset-lifecycle__step"><i class="fas fa-search" aria-hidden="true"></i><strong>Review</strong><span>Nilai kesesuaian dengan tujuan.</span></div>
+                    <div class="mindset-lifecycle__step"><i class="fas fa-user-check" aria-hidden="true"></i><strong>Authorize</strong><span>Berikan kewenangan penggunaan.</span></div>
+                    <div class="mindset-lifecycle__step"><i class="fas fa-play-circle" aria-hidden="true"></i><strong>Use</strong><span>Gunakan untuk keputusan yang ditetapkan.</span></div>
+                    <div class="mindset-lifecycle__step"><i class="fas fa-sync-alt" aria-hidden="true"></i><strong>Update</strong><span>Kelola perubahan dan jejaknya.</span></div>
+                    <div class="mindset-lifecycle__step"><i class="fas fa-box-open" aria-hidden="true"></i><strong>Handover</strong><span>Serahkan informasi yang dapat dipakai.</span></div>
+                </div>
+            </section>
+
+            <section class="mindset-section" aria-labelledby="managed-title">
+                <div class="mindset-section__heading"><h2 id="managed-title">Informasi Tidak Terkelola vs Informasi Terkelola</h2><p>Teknologi BIM tidak otomatis menciptakan kendali. Kendali muncul ketika aturan, status, tanggung jawab, dan tujuan penggunaan dipahami bersama.</p></div>
+                <div class="mindset-comparison">
+                    <article class="mindset-comparison__panel mindset-comparison__panel--unmanaged"><h3><i class="fas fa-unlink text-danger me-2" aria-hidden="true"></i>Tidak terkelola</h3><ul><li>Versi yang berlaku tidak jelas.</li><li>Perubahan tersebar di kanal informal.</li><li>Dasar keputusan sulit ditelusuri.</li><li>Wewenang pelepasan informasi tidak jelas.</li><li>File terbaru dianggap otomatis valid.</li></ul></article>
+                    <article class="mindset-comparison__panel mindset-comparison__panel--managed"><h3><i class="fas fa-link text-success me-2" aria-hidden="true"></i>Terkelola</h3><ul><li>Status dan versi dapat ditelusuri.</li><li>Perubahan memiliki audit trail.</li><li>Fungsi pembuat, peninjau, pemberi otorisasi, dan pengguna jelas.</li><li>Informasi dilepas sesuai tujuan penggunaan.</li><li>Tim mengikuti workflow yang disepakati.</li></ul></article>
+                </div>
+            </section>
+
+            <section class="mindset-section" aria-labelledby="purpose-title">
+                <div class="mindset-section__heading"><h2 id="purpose-title">BIM Harus Terkait Tujuan Proyek</h2><p>Setiap BIM Use membutuhkan geometri, atribut, tingkat keandalan, dan alur kerja yang berbeda. Mulailah dari keputusan yang ingin didukung, bukan dari software atau detail maksimum.</p></div>
+                <div class="mindset-grid mindset-grid--four">
+                    <article class="mindset-card"><span class="mindset-card__icon"><i class="fas fa-object-group" aria-hidden="true"></i></span><h3>Coordination</h3><p>Hubungan spasial dan informasi lintas disiplin harus cukup konsisten untuk mengidentifikasi isu.</p></article>
+                    <article class="mindset-card"><span class="mindset-card__icon"><i class="fas fa-calculator" aria-hidden="true"></i></span><h3>Quantity / 5D</h3><p>Klasifikasi, kuantitas, dan spesifikasi perlu dapat diuji sebelum dipakai untuk estimasi atau pengadaan.</p></article>
+                    <article class="mindset-card"><span class="mindset-card__icon"><i class="fas fa-calendar-alt" aria-hidden="true"></i></span><h3>4D Planning</h3><p>Elemen dan aktivitas perlu terhubung secara masuk akal untuk menilai urutan serta dampak waktu.</p></article>
+                    <article class="mindset-card"><span class="mindset-card__icon"><i class="fas fa-clipboard-list" aria-hidden="true"></i></span><h3>Handover</h3><p>Identitas aset dan data yang dibutuhkan pengguna akhir disiapkan sepanjang delivery, bukan hanya saat penutupan.</p></article>
+                </div>
+            </section>
+
+            <section class="mindset-section" aria-labelledby="dimensions-title">
+                <div class="mindset-section__heading"><h2 id="dimensions-title">Dimensi BIM sebagai Shorthand</h2><p>Label dimensi membantu percakapan, tetapi bukan tujuan BIM. Fokus utama tetap pada BIM Use dan kebutuhan informasi yang harus dipenuhi.</p></div>
+                <div class="mindset-grid mindset-grid--three mindset-dimension-core">
+                    <article class="mindset-card"><span class="mindset-dimension-label">3D</span><h3>Geometry</h3><p>Bentuk, lokasi, dan hubungan spasial: apa yang akan dibangun.</p></article>
+                    <article class="mindset-card"><span class="mindset-dimension-label">4D</span><h3>Time</h3><p>Hubungan model dengan urutan dan jadwal: kapan serta bagaimana tahapan berlangsung.</p></article>
+                    <article class="mindset-card"><span class="mindset-dimension-label">5D</span><h3>Quantity / Cost</h3><p>Hubungan model dengan kuantitas dan biaya untuk memahami dampak keputusan.</p></article>
+                </div>
+                <div class="mindset-beyond"><h3>Beyond 5D</h3><p>Istilah 6D, 7D, 8D dan seterusnya dapat berbeda antar organisasi, vendor, negara, dan literatur. Istilah tersebut dapat digunakan untuk sustainability/performance, operation &amp; asset management, safety, lifecycle, resilience, atau konteks lain. Definisikan maknanya di awal proyek.</p><p><strong>Jangan menilai kematangan BIM dari jumlah “D”.</strong> Nilai muncul ketika informasi benar-benar mendukung penggunaan dan keputusan yang disepakati.</p></div>
+            </section>
+
+            <section class="mindset-section" aria-labelledby="contractor-title">
+                <div class="mindset-section__heading"><h2 id="contractor-title">Nilai BIM bagi Kontraktor</h2><p>Nilai BIM terlihat ketika informasi yang dapat dipercaya membantu tim mengurangi ketidakpastian dalam delivery.</p></div>
+                <div class="mindset-grid mindset-grid--five">
+                    <article class="mindset-card"><span class="mindset-card__icon"><i class="fas fa-clock" aria-hidden="true"></i></span><h3>Time</h3><p>Urutan dan dampak perubahan lebih mudah ditinjau.</p></article>
+                    <article class="mindset-card"><span class="mindset-card__icon"><i class="fas fa-coins" aria-hidden="true"></i></span><h3>Cost</h3><p>Basis kuantitas dan keputusan biaya lebih dapat diverifikasi.</p></article>
+                    <article class="mindset-card"><span class="mindset-card__icon"><i class="fas fa-check-double" aria-hidden="true"></i></span><h3>Quality</h3><p>Ketidaksesuaian dapat ditemukan dan ditindaklanjuti lebih terstruktur.</p></article>
+                    <article class="mindset-card"><span class="mindset-card__icon"><i class="fas fa-history" aria-hidden="true"></i></span><h3>Claims</h3><p>Jejak perubahan dan dasar keputusan lebih mudah ditelusuri.</p></article>
+                    <article class="mindset-card"><span class="mindset-card__icon"><i class="fas fa-key" aria-hidden="true"></i></span><h3>Handover</h3><p>Informasi akhir lebih siap dipakai oleh pemilik dan operator.</p></article>
+                </div>
+            </section>
+
+            <section class="mindset-section" aria-labelledby="misconceptions-title">
+                <div class="mindset-section__heading"><h2 id="misconceptions-title">Kesalahpahaman Umum</h2><p>Buka setiap pernyataan untuk melihat cara berpikir yang lebih tepat.</p></div>
+                <div class="mindset-misconceptions">
+                    <details><summary>“Kalau sudah Revit, berarti sudah BIM.”</summary><p>Software dapat membantu produksi model, tetapi BIM juga membutuhkan tujuan, data, proses kolaborasi, pemeriksaan, otorisasi, dan penggunaan informasi.</p></details>
+                    <details><summary>“Model 3D yang detail pasti lebih baik.”</summary><p>Detail hanya bernilai jika dibutuhkan dan dapat dipercaya. Detail berlebihan dapat menambah pekerjaan tanpa membantu keputusan.</p></details>
+                    <details><summary>“File paling baru pasti file yang berlaku.”</summary><p>Waktu modifikasi tidak membuktikan status atau kewenangan. Tim perlu memeriksa versi, status, sumber, dan tujuan pelepasannya.</p></details>
+                    <details><summary>“BIM hanya pekerjaan BIM Modeller.”</summary><p>Modeller berperan dalam produksi, tetapi engineer, planner, QS, QA/QC, site team, project manager, reviewer, dan approver ikut menentukan kualitas serta penggunaan informasi.</p></details>
+                    <details><summary>“CDE hanyalah satu software atau server.”</summary><p>Pada tingkat mindset, CDE dipahami sebagai pendekatan terkelola untuk informasi bersama—mencakup proses, tanggung jawab, status, dan teknologi pendukungnya.</p></details>
+                </div>
+            </section>
+
+            <section class="mindset-section mindset-references" aria-labelledby="references-title">
+                <div class="mindset-section__heading"><h2 id="references-title">Rujukan untuk Belajar Lebih Lanjut</h2><p>Standar menjadi fondasi normatif; dokumentasi openBIM dan vendor membantu memahami interoperabilitas serta konteks implementasi.</p></div>
+                <div class="mindset-grid mindset-grid--three">
+                    <article class="mindset-card"><span class="mindset-card__icon"><i class="fas fa-book" aria-hidden="true"></i></span><h3>Normatif</h3><ul><li><a href="https://www.iso.org/standard/68078.html" target="_blank" rel="noopener noreferrer">ISO 19650-1</a> — konsep dan prinsip manajemen informasi.</li><li><a href="https://www.iso.org/standard/68080.html" target="_blank" rel="noopener noreferrer">ISO 19650-2</a> — fase delivery aset.</li><li><a href="https://www.iso.org/standard/82914.html" target="_blank" rel="noopener noreferrer">ISO 7817-1</a> — level of information need.</li></ul></article>
+                    <article class="mindset-card"><span class="mindset-card__icon"><i class="fas fa-exchange-alt" aria-hidden="true"></i></span><h3>Open / interoperability</h3><ul><li><a href="https://www.buildingsmart.org/standards/bsi-standards/industry-foundation-classes/" target="_blank" rel="noopener noreferrer">buildingSMART — Industry Foundation Classes (IFC)</a></li><li><a href="https://standards.buildingsmart.org/" target="_blank" rel="noopener noreferrer">buildingSMART Standards Server</a></li></ul></article>
+                    <article class="mindset-card"><span class="mindset-card__icon"><i class="fas fa-laptop-code" aria-hidden="true"></i></span><h3>Industry / technology</h3><ul><li><a href="https://www.autodesk.com/solutions/aec/bim" target="_blank" rel="noopener noreferrer">Autodesk BIM resources</a></li><li><a href="https://www.autodesk.com/solutions/5d-bim" target="_blank" rel="noopener noreferrer">Autodesk 5D BIM context</a></li></ul><p>Gunakan dokumentasi vendor sebagai referensi implementasi, bukan sebagai fondasi normatif.</p></article>
+                </div>
+            </section>
+
+            <p class="mindset-summary">BIM bukan sekadar pemodelan 3D atau pengoperasian software. BIM adalah proses kolaboratif berbasis informasi untuk mendukung keputusan proyek dan menciptakan nilai.</p>
+
+            <section class="quiz-mindset-section" aria-labelledby="quiz-title">
+                <div class="mindset-section__heading"><h2 id="quiz-title"><i class="fas fa-question-circle me-2" aria-hidden="true"></i>Quiz BIM Mindset</h2><p>Uji pemahaman dan pertimbangan Anda melalui 10 pertanyaan acak—bukan hafalan software.</p></div>
+                <div id="quiz-container" class="card">
+                    <div class="card-body p-4">
+                        <div id="quiz-intro" class="text-center"><button id="start-quiz-btn" class="btn btn-primary px-4 py-2">Mulai Quiz</button></div>
+                        <div id="quiz-content" style="display: none;">
+                            <div id="question-header" class="mb-3"><div class="d-flex justify-content-between align-items-center gap-2"><span id="question-counter" class="badge bg-secondary">Pertanyaan 1 dari 10</span><span id="question-level" class="badge bg-light text-muted"></span></div></div>
+                            <div id="question-display" class="mb-4"><h4 id="question-text" class="mb-3"></h4><div id="choices-container"></div></div>
+                            <div id="navigation-buttons" class="d-flex justify-content-between gap-2"><button id="prev-btn" class="btn btn-outline-secondary" disabled>Sebelumnya</button><button id="next-btn" class="btn btn-primary" disabled>Selanjutnya</button></div>
+                        </div>
+                        <div id="quiz-results" style="display: none;">
+                            <div id="score-summary" class="text-center mb-4"><h3 id="final-score" class="mb-2"></h3><p id="score-percentage" class="text-muted"></p></div>
+                            <div id="results-review" class="mb-3"></div>
+                            <div class="text-center"><button id="retry-quiz-btn" class="btn btn-success">Coba Lagi</button></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <nav class="mindset-next" aria-label="Pembelajaran berikutnya">
+                <p class="mb-2">Lanjutkan pemahaman dari mindset menuju peran, aturan main, dan pengelolaan status informasi.</p>
+                <div class="mindset-next__links"><a href="/pages/peran-role.html">Peran &amp; Tanggung Jawab</a><span aria-hidden="true">&rarr;</span><a href="/pages/standards.html">Standar &amp; Aturan Main</a><span aria-hidden="true">&rarr;</span><a href="/pages/manajemen-informasi-validity.html">Definisi &amp; Status Informasi</a></div>
+            </nav>
+        </div>
+    </main>
+
     <div id="footer-container"></div>
-    <!-- Footer End -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top" aria-label="Kembali ke atas"><i class="bi bi-arrow-up" aria-hidden="true"></i></a>
 
-    <!-- Back to Top -->
-    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
-
-    <!-- JavaScript Libraries -->
     <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
     <script src="../lib/wow/wow.min.js"></script>
     <script src="../lib/easing/easing.min.js"></script>
     <script src="../lib/waypoints/waypoints.min.js"></script>
     <script src="../lib/owlcarousel/owl.carousel.min.js"></script>
-
-    <!-- Template Javascript -->
     <script src="../js/main.js"></script>
     <script src="../js/user.js" defer></script>
-
-    <!-- Quiz Mindset Script -->
-    <script src="/js/bim-mindset-quiz.js?v=20260313b"></script>
-
+    <script src="/js/bim-mindset-quiz.js?v=20260928a"></script>
 </body>
 
 </html>
-
